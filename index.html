@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cgcsr.in: CSR for CG</title>
+<meta name="claude:search" content="An independent bilingual (English and Hindi) awareness website that lists company CSR schemes and welfare programmes in Chhattisgarh. Visitors answer a few filter questions such as district, who they are, category and family income to see programmes that may apply to them, each with official sources and a last-verified date. It works like a scheme finder or eligibility checker, in a deep teal and turmeric design.">
+<meta name="description" content="Independent awareness site listing CSR schemes of public sector and private companies in Chhattisgarh, with sources. Not a government website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap">
+<style>
+/* VOICE: plain, helpful, careful; a trusted neighbour, never an official notice.
+   IDEA: a village notice board with a question card: answer, then read the pinned slips.
+   PICTURE: the finder card itself, large on a deep teal field, results pinned below.
+   COLOUR: deep sal-forest teal field, white paper, turmeric accent for "apply" cues.
+   TYPE: Mukta (Latin + Devanagari) for everything. LAYOUT: teal band with finder, then results, companies, links, about. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e1715);--ink:light-dark(#14201e,#e6eeea);--mute:light-dark(#51605c,#a7b6b1);
+--band:light-dark(#0f4c45,#0a332e);--bandink:#f3f7f5;--card:light-dark(#ffffff,#15221f);--line:light-dark(#d8e2de,#2a3a36);
+--soft:light-dark(#f1f6f4,#111d1a);--acc:#f2b134;--accink:#1d1606;--warn:light-dark(#8a4b00,#f5c26b);--ok:light-dark(#0f6b4f,#6fd3ad)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Mukta,"Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.notice{background:var(--acc);color:var(--accink);font-size:15px;padding:8px max(5vw,16px);text-align:center}
+header{background:var(--band);color:var(--bandink)}
+.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;padding:14px max(5vw,16px) 0}
+.logo{font-weight:800;font-size:24px;text-decoration:none;letter-spacing:.2px}.logo span{color:var(--acc)}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:16px}nav a{text-decoration:none;opacity:.9;padding:10px 0}nav a:hover{text-decoration:underline}
+.lang{background:transparent;color:var(--bandink);border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:8px 16px;font:600 15px Mukta,sans-serif;cursor:pointer;min-height:44px}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,48px);align-items:start}
+h1{font-size:clamp(32px,4.6vw,50px);line-height:1.05;margin:8px 0 14px;text-wrap:balance;font-weight:800}
+.lead{font-size:18px;max-width:34em;opacity:.95;margin:0 0 12px}
+.small{font-size:14px;opacity:.85}
+.finder{background:var(--card);color:var(--ink);border-radius:14px;padding:clamp(18px,2.5vw,28px);box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.finder h2{margin:0 0 14px;font-size:22px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:block;font-weight:600;font-size:15px;margin-bottom:4px}
+select{width:100%;min-height:46px;font:16px Mukta,sans-serif;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--soft);color:var(--ink)}
+select:focus,button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;align-items:center}
+.btn{min-height:46px;border-radius:8px;border:0;padding:10px 20px;font:600 16px Mukta,sans-serif;cursor:pointer;background:var(--band);color:#fff}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.count{font-size:15px;color:var(--mute)}
+h2.sec{font-size:clamp(26px,3vw,34px);line-height:1.1;margin:0 0 6px}
+.sub{color:var(--mute);margin:0 0 20px;max-width:60em}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.card h3{margin:0;font-size:20px;line-height:1.25}
+.org{font-size:14px;color:var(--mute);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:13px;padding:2px 10px;border-radius:999px;background:var(--soft);border:1px solid var(--line);white-space:nowrap}
+.tag.apply{background:var(--acc);color:var(--accink);border-color:var(--acc);font-weight:600}
+.tag.off{color:var(--ok)}.tag.news{color:var(--warn)}
+.card p{margin:0}.card ul{margin:0;padding-left:20px}
+.k{font-weight:600}
+.status{font-size:15px;color:var(--warn)}
+details summary{cursor:pointer;font-weight:600;min-height:32px}
+.src{font-size:14px;color:var(--mute);border-top:1px solid var(--line);padding-top:8px;margin-top:auto}
+.src a{overflow-wrap:anywhere}
+.empty{padding:24px;border:1px dashed var(--line);border-radius:12px;background:var(--soft)}
+.alt-bg{background:var(--soft)}
+.groups{display:grid;gap:26px}
+.olist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.o{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;font-size:15px}
+.o b{display:block;font-size:17px}
+.o .note{color:var(--warn);margin-top:6px}
+.about{max-width:760px}
+.about h3{margin:22px 0 6px;font-size:20px}
+footer{background:var(--band);color:var(--bandink);font-size:15px}
+footer p{margin:4px 0}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}body{font-size:16px}}
+@media(prefers-reduced-motion:no-preference){.card{animation:in .25s ease-out both}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1}}}
+</style>
+</head>
+<body>
+<div class="notice" data-i="notice">Independent awareness website. Not a government website. Not linked to any company or government body. Always confirm with the official source.</div>
+<header>
+  <div class="top wrap">
+    <a class="logo" href="#top" id="top">cgcsr<span>.in</span></a>
+    <nav>
+      <a href="#find" data-i="navFind">Find schemes</a>
+      <a href="#companies" data-i="navOrgs">Companies</a>
+      <a href="#other" data-i="navOther">Other schemes</a>
+      <a href="#about" data-i="navAbout">About</a>
+    </nav>
+    <button class="lang" id="lang" type="button" aria-label="Switch language">हिंदी</button>
+  </div>
+  <div class="band wrap hero" id="find">
+    <div>
+      <h1 data-i="title">Company help programmes in Chhattisgarh, in one place</h1>
+      <p class="lead" data-i="lead">Companies working in Chhattisgarh run free coaching, scholarships, health care and skill training under CSR (Corporate Social Responsibility). Answer a few questions to see what may apply to you.</p>
+      <p class="small" data-i="leadNote">Every entry shows where the information came from and when we last checked it. Rules change, so confirm with the company before you apply.</p>
+    </div>
+    <form class="finder" id="finder" autocomplete="off">
+      <h2 data-i="fTitle">Tell us about yourself</h2>
+      <div class="grid">
+        <div><label for="fd" data-i="qDistrict">Your district</label><select id="fd"></select></div>
+        <div><label for="fr" data-i="qWho">I am looking for help for</label><select id="fr"></select></div>
+        <div><label for="fg" data-i="qGender">Gender</label><select id="fg"></select></div>
+        <div><label for="fc" data-i="qCat">Social category</label><select id="fc"></select></div>
+        <div><label for="fi" data-i="qInc">Family income per year</label><select id="fi"></select></div>
+        <div><label for="fn" data-i="qNeed">Type of help</label><select id="fn"></select></div>
+      </div>
+      <div class="actions">
+        <button class="btn" type="submit" data-i="show">Show programmes</button>
+        <button class="btn alt" type="button" id="reset" data-i="reset">Clear answers</button>
+        <span class="count" id="count" aria-live="polite"></span>
+      </div>
+    </form>
+  </div>
+</header>
+
+<main>
+  <section class="band" id="results"><div class="wrap">
+    <h2 class="sec" data-i="rTitle">Programmes that may apply</h2>
+    <p class="sub" data-i="rSub">"Apply / get selected" means a person can apply or be chosen. "Area programme" means it serves villages or areas, with no individual form.</p>
+    <div class="cards" id="cards"></div>
+  </div></section>
+
+  <section class="band alt-bg" id="companies"><div class="wrap">
+    <h2 class="sec" data-i="oTitle">Companies and their CSR pages</h2>
+    <p class="sub" data-i="oSub">Public sector and private companies working in Chhattisgarh. Where we have not yet found public information, we say so.</p>
+    <div class="groups" id="orgs"></div>
+  </div></section>
+
+  <section class="band" id="other"><div class="wrap">
+    <h2 class="sec" data-i="gTitle">Other government schemes</h2>
+    <p class="sub" data-i="gSub">This site covers company CSR programmes. For government schemes, use the official portals below. A short guide to major schemes will be added here later.</p>
+    <div class="olist" id="gov"></div>
+  </div></section>
+
+  <section class="band alt-bg" id="about"><div class="wrap about">
+    <h2 class="sec" data-i="aTitle">About this website</h2>
+    <div id="aboutBody"></div>
+  </div></section>
+</main>
+
+<footer class="band"><div class="wrap">
+  <p><b>cgcsr.in</b> · <span data-i="fNot">An independent, non-commercial awareness initiative. Not a government website and not affiliated with any government body or company.</span></p>
+  <p><span data-i="fUpd">Data last updated</span>: <span id="upd"></span></p>
+</div></footer>
+
+<script src="data/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
