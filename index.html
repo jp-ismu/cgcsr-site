@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>cgcsr.in: CSR for CG</title>
 <meta name="claude:search" content="An independent bilingual (English and Hindi) awareness website that lists company CSR schemes and welfare programmes in Chhattisgarh. Visitors answer a few filter questions such as district, who they are, category and family income to see programmes that may apply to them, each with official sources and a last-verified date. It works like a scheme finder or eligibility checker, in a deep teal and turmeric design.">
-<meta name="description" content="Independent awareness site listing CSR schemes of public sector and private companies in Chhattisgarh, with sources. Not a government website.">
+<meta name="description" content="Independent awareness site listing CSR schemes of public sector and private companies in Chhattisgarh, and major Chhattisgarh Government welfare schemes in simple language, with sources. Not a government website.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap">
 <style>
@@ -71,6 +71,16 @@ details summary{cursor:pointer;font-weight:600;min-height:32px}
 .about h3{margin:22px 0 6px;font-size:20px}
 footer{background:var(--band);color:var(--bandink);font-size:15px}
 footer p{margin:4px 0}
+.tag.gov{background:var(--band);color:#fff;border-color:var(--band)}
+.simple{font-size:18px;font-weight:600}
+.flow{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:0}
+.flow li{position:relative;display:flex;gap:10px;align-items:flex-start;padding:0 0 14px}
+.flow li:not(:last-child)::after{content:"";position:absolute;left:15px;top:32px;bottom:2px;border-left:2px dashed var(--acc)}
+.flow .n{flex:none;width:32px;height:32px;border-radius:50%;background:var(--acc);color:var(--accink);font-weight:800;display:grid;place-items:center}
+.flow li>span:last-child{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:5px 10px;flex:1}
+.flow li:last-child>span:last-child{border-color:var(--ok);font-weight:600}
+.offbtn{align-self:flex-start;text-decoration:none;display:inline-flex;align-items:center}
+.links-h{margin:32px 0 12px;font-size:20px}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}body{font-size:16px}}
 @media(prefers-reduced-motion:no-preference){.card{animation:in .25s ease-out both}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1}}}
@@ -84,7 +94,7 @@ footer p{margin:4px 0}
     <nav>
       <a href="#find" data-i="navFind">Find schemes</a>
       <a href="#companies" data-i="navOrgs">Companies</a>
-      <a href="#other" data-i="navOther">Other schemes</a>
+      <a href="#other" data-i="navOther">Govt schemes</a>
       <a href="#about" data-i="navAbout">About</a>
     </nav>
     <button class="lang" id="lang" type="button" aria-label="Switch language">हिंदी</button>
@@ -128,8 +138,11 @@ footer p{margin:4px 0}
   </div></section>
 
   <section class="band" id="other"><div class="wrap">
-    <h2 class="sec" data-i="gTitle">Other government schemes</h2>
-    <p class="sub" data-i="gSub">This site covers company CSR programmes. For government schemes, use the official portals below. A short guide to major schemes will be added here later.</p>
+    <h2 class="sec" data-i="gTitle">Chhattisgarh Government schemes</h2>
+    <p class="sub" data-i="gSub">Main State Government schemes, explained simply, with the steps to apply. These cards follow your answers above. Always check the official page: rules and dates change.</p>
+    <p class="count" id="gcount" aria-live="polite"></p>
+    <div class="cards" id="gcards"></div>
+    <h3 class="links-h" data-i="gLinks">Official portals to search more schemes</h3>
     <div class="olist" id="gov"></div>
   </div></section>
 
@@ -141,7 +154,7 @@ footer p{margin:4px 0}
 
 <footer class="band"><div class="wrap">
   <p><b>cgcsr.in</b> · <span data-i="fNot">An independent, non-commercial awareness initiative. Not a government website and not affiliated with any government body or company.</span></p>
-  <p><span data-i="fUpd">Data last updated</span>: <span id="upd"></span></p>
+  <p><span data-i="fUpd">Data last updated</span>: <span id="upd"></span> · <a href="mailto:contact@cgcsr.in">contact@cgcsr.in</a></p>
 </div></footer>
 
 <script src="data/data.js"></script>

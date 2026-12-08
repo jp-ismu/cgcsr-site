@@ -2,7 +2,7 @@
 const D = window.CGCSR;
 const T = {
   en:{notice:"Independent awareness website. Not a government website. Not linked to any company or government body. Always confirm with the official source.",
-    navFind:"Find schemes",navOrgs:"Companies",navOther:"Other schemes",navAbout:"About",
+    navFind:"Find schemes",navOrgs:"Companies",navOther:"Govt schemes",navAbout:"About",
     title:"Company help programmes in Chhattisgarh, in one place",
     lead:"Companies working in Chhattisgarh run free coaching, scholarships, health care and skill training under CSR (Corporate Social Responsibility). Answer a few questions to see what may apply to you.",
     leadNote:"Every entry shows where the information came from and when we last checked it. Rules change, so confirm with the company before you apply.",
@@ -10,13 +10,13 @@ const T = {
     show:"Show programmes",reset:"Clear answers",rTitle:"Programmes that may apply",
     rSub:"\"Apply / get selected\" means a person can apply or be chosen. \"Area programme\" means it serves villages or areas, with no individual form.",
     oTitle:"Companies and their CSR pages",oSub:"Public sector and private companies working in Chhattisgarh. Where we have not yet found public information, we say so.",
-    gTitle:"Other government schemes",gSub:"This site covers company CSR programmes. For government schemes, use the official portals below. A short guide to major schemes will be added here later.",
+    gTitle:"Chhattisgarh Government schemes",gSub:"Main State Government schemes, explained simply, with the steps to apply. These cards follow your answers above. Always check the official page: rules and dates change.",gLinks:"Official portals to search more schemes",gNone:"No State Government scheme in our list matched all your answers. Try \"Any / not sure\" for one question, or search myScheme below.",gTag:"Chhattisgarh Govt scheme",flow:"How to apply: step by step",docs:"Documents usually needed",notFor:"Not eligible",offPage:"Open official page",gn:(x)=>x===1?"1 government scheme":x+" government schemes",
     aTitle:"About this website",fNot:"An independent, non-commercial awareness initiative. Not a government website and not affiliated with any government body or company.",fUpd:"Data last updated",
     any:"Any / not sure",allD:"All districts",
-    who:{student:"A student",youth:"A young job seeker",women:"A woman or girl",child:"A child (health or schooling)",farmer:"A farmer or village",senior:"An elderly person"},
+    who:{student:"A student",youth:"A young job seeker",women:"A woman or girl",child:"A child (health or schooling)",farmer:"A farmer or village",worker:"A worker or labourer",senior:"An elderly person"},
     gen:{female:"Female",male:"Male"},cat:{ST:"Scheduled Tribe (ST)",SC:"Scheduled Caste (SC)",OBC:"Other Backward Class (OBC)",GEN:"General"},
     inc:{a:"Up to ₹72,000",b:"₹72,001 to ₹2.5 lakh",c:"₹2.5 lakh to ₹8 lakh",d:"More than ₹8 lakh"},
-    need:{education:"Education and coaching",health:"Health and treatment",skills:"Skill training and jobs",livelihood:"Farming and livelihood",community:"Village facilities"},
+    need:{education:"Education and coaching",health:"Health and treatment",skills:"Skill training and jobs",livelihood:"Farming and livelihood",community:"Village facilities",financial:"Pension or cash support"},
     apply:"Apply / get selected",area:"Area programme",central:"Central PSU",state:"State PSU",private:"Private company",
     whoCan:"Who can benefit",what:"What you get",how:"How to get it",where:"Districts",allCG:"All of Chhattisgarh",
     off:"Rules from official source",news:"Rules from news report: confirm",srcs:"Sources",verified:"Last verified",offS:"official",newsS:"news report",
@@ -27,9 +27,9 @@ const T = {
 <h3>What this site is not</h3><p>This is <b>not</b> a government website and it is <b>not</b> run by or linked to any company or government body. We do not take applications, collect fees or select beneficiaries. Nobody from this site will ask you for money or documents.</p>
 <h3>How we check information</h3><p>Every programme links to its source and shows the date we last checked it. "Rules from official source" means the eligibility comes from the company's or Government's own page. "Rules from news report" means we found it in a news report and it must be confirmed with the company. Programmes and rules change every year, so always confirm with the company before you apply.</p>
 <h3>Why companies run these programmes</h3><p>Under Section 135 of the Companies Act, 2013, companies above certain size or profit limits must spend at least 2% of their average net profit on CSR. Company-wise and district-wise spending is published on the <a href="https://www.csr.gov.in/">National CSR Portal</a>.</p>
-<h3>Found a mistake?</h3><p>Please tell us so we can correct it. Contact details will be added here soon.</p>`},
+<h3>Found a mistake?</h3><p>Please tell us so we can correct it. Email <a href="mailto:contact@cgcsr.in">contact@cgcsr.in</a> with the programme name and what is wrong. We cannot process applications or answer questions about your personal eligibility: please contact the department or company for that.</p>`},
   hi:{notice:"स्वतंत्र जागरूकता वेबसाइट। यह सरकारी वेबसाइट नहीं है। किसी कंपनी या सरकारी संस्था से संबद्ध नहीं। हमेशा आधिकारिक स्रोत से पुष्टि करें।",
-    navFind:"योजना खोजें",navOrgs:"कंपनियां",navOther:"अन्य योजनाएं",navAbout:"परिचय",
+    navFind:"योजना खोजें",navOrgs:"कंपनियां",navOther:"सरकारी योजनाएं",navAbout:"परिचय",
     title:"छत्तीसगढ़ में कंपनियों के सहायता कार्यक्रम, एक ही जगह",
     lead:"छत्तीसगढ़ में काम करने वाली कंपनियां सीएसआर (कॉरपोरेट सामाजिक दायित्व) के तहत निःशुल्क कोचिंग, छात्रवृत्ति, इलाज और कौशल प्रशिक्षण देती हैं। कुछ सवालों के जवाब दें और देखें कि आपके लिए क्या हो सकता है।",
     leadNote:"हर जानकारी के साथ उसका स्रोत और हमारी पिछली जांच की तिथि दी गई है। नियम बदलते रहते हैं, इसलिए आवेदन से पहले कंपनी से पुष्टि करें।",
@@ -37,13 +37,13 @@ const T = {
     show:"कार्यक्रम दिखाएं",reset:"जवाब हटाएं",rTitle:"आपके लिए संभावित कार्यक्रम",
     rSub:"\"आवेदन / चयन\" का अर्थ है कि व्यक्ति आवेदन कर सकता है या चुना जा सकता है। \"क्षेत्र कार्यक्रम\" गांवों या क्षेत्रों के लिए है, इसमें व्यक्तिगत फॉर्म नहीं होता।",
     oTitle:"कंपनियां और उनके सीएसआर पेज",oSub:"छत्तीसगढ़ में काम करने वाली सार्वजनिक और निजी कंपनियां। जहां हमें सार्वजनिक जानकारी अभी नहीं मिली, वहां हमने यह साफ़ लिखा है।",
-    gTitle:"अन्य सरकारी योजनाएं",gSub:"यह साइट कंपनियों के सीएसआर कार्यक्रमों के बारे में है। सरकारी योजनाओं के लिए नीचे दिए आधिकारिक पोर्टल देखें। मुख्य योजनाओं की संक्षिप्त जानकारी बाद में जोड़ी जाएगी।",
+    gTitle:"छत्तीसगढ़ शासन की योजनाएं",gSub:"राज्य सरकार की मुख्य योजनाएं, सरल भाषा में, आवेदन के चरणों के साथ। ये कार्ड ऊपर दिए आपके जवाबों के अनुसार दिखते हैं। हमेशा आधिकारिक पेज देखें: नियम और तिथियां बदलती हैं।",gLinks:"और योजनाएं खोजने के लिए आधिकारिक पोर्टल",gNone:"हमारी सूची की कोई राज्य सरकारी योजना आपके सभी जवाबों से मेल नहीं खाई। किसी एक सवाल में \"कोई भी / पता नहीं\" चुनें, या नीचे माईस्कीम पर खोजें।",gTag:"छत्तीसगढ़ शासन की योजना",flow:"आवेदन कैसे करें: चरण दर चरण",docs:"आमतौर पर ज़रूरी दस्तावेज़",notFor:"पात्र नहीं",offPage:"आधिकारिक पेज खोलें",gn:(x)=>x+" सरकारी योजनाएं",
     aTitle:"इस वेबसाइट के बारे में",fNot:"एक स्वतंत्र, गैर-व्यावसायिक जागरूकता पहल। यह सरकारी वेबसाइट नहीं है और किसी सरकारी संस्था या कंपनी से संबद्ध नहीं है।",fUpd:"जानकारी पिछली बार अपडेट",
     any:"कोई भी / पता नहीं",allD:"सभी ज़िले",
-    who:{student:"विद्यार्थी",youth:"नौकरी खोज रहे युवा",women:"महिला या बालिका",child:"बच्चा (इलाज या पढ़ाई)",farmer:"किसान या गांव",senior:"बुज़ुर्ग"},
+    who:{student:"विद्यार्थी",youth:"नौकरी खोज रहे युवा",women:"महिला या बालिका",child:"बच्चा (इलाज या पढ़ाई)",farmer:"किसान या गांव",worker:"श्रमिक या मजदूर",senior:"बुज़ुर्ग"},
     gen:{female:"महिला",male:"पुरुष"},cat:{ST:"अनुसूचित जनजाति (एसटी)",SC:"अनुसूचित जाति (एससी)",OBC:"अन्य पिछड़ा वर्ग (ओबीसी)",GEN:"सामान्य"},
     inc:{a:"₹72,000 तक",b:"₹72,001 से ₹2.5 लाख",c:"₹2.5 लाख से ₹8 लाख",d:"₹8 लाख से अधिक"},
-    need:{education:"शिक्षा और कोचिंग",health:"स्वास्थ्य और इलाज",skills:"कौशल प्रशिक्षण और रोज़गार",livelihood:"खेती और आजीविका",community:"गांव की सुविधाएं"},
+    need:{education:"शिक्षा और कोचिंग",health:"स्वास्थ्य और इलाज",skills:"कौशल प्रशिक्षण और रोज़गार",livelihood:"खेती और आजीविका",community:"गांव की सुविधाएं",financial:"पेंशन या आर्थिक सहायता"},
     apply:"आवेदन / चयन",area:"क्षेत्र कार्यक्रम",central:"केंद्रीय सार्वजनिक उपक्रम",state:"राज्य सार्वजनिक उपक्रम",private:"निजी कंपनी",
     whoCan:"किसे लाभ",what:"क्या मिलता है",how:"कैसे प्राप्त करें",where:"ज़िले",allCG:"पूरा छत्तीसगढ़",
     off:"नियम आधिकारिक स्रोत से",news:"नियम समाचार से: पुष्टि करें",srcs:"स्रोत",verified:"पिछली जांच",offS:"आधिकारिक",newsS:"समाचार",
@@ -54,7 +54,7 @@ const T = {
 <h3>यह साइट क्या नहीं है</h3><p>यह <b>सरकारी वेबसाइट नहीं</b> है और किसी कंपनी या सरकारी संस्था द्वारा <b>संचालित या संबद्ध नहीं</b> है। हम आवेदन नहीं लेते, कोई शुल्क नहीं लेते और लाभार्थियों का चयन नहीं करते। इस साइट की ओर से कोई भी आपसे पैसे या दस्तावेज़ नहीं मांगेगा।</p>
 <h3>हम जानकारी कैसे जांचते हैं</h3><p>हर कार्यक्रम के साथ उसका स्रोत और हमारी पिछली जांच की तिथि दी गई है। "नियम आधिकारिक स्रोत से" का अर्थ है कि पात्रता कंपनी या सरकार के अपने पेज से ली गई है। "नियम समाचार से" का अर्थ है कि यह जानकारी समाचार से मिली है और कंपनी से पुष्टि ज़रूरी है। हिंदी पाठ इस साइट द्वारा किया गया अनुवाद है; अंतर होने पर आधिकारिक स्रोत मान्य होगा।</p>
 <h3>कंपनियां ये कार्यक्रम क्यों चलाती हैं</h3><p>कंपनी अधिनियम, 2013 की धारा 135 के तहत तय आकार या मुनाफ़े से ऊपर की कंपनियों को अपने औसत शुद्ध लाभ का कम से कम 2% सीएसआर पर खर्च करना होता है। कंपनी और ज़िलेवार खर्च <a href="https://www.csr.gov.in/">राष्ट्रीय सीएसआर पोर्टल</a> पर प्रकाशित है।</p>
-<h3>कोई गलती मिली?</h3><p>कृपया हमें बताएं ताकि हम सुधार सकें। संपर्क जानकारी जल्द ही यहां जोड़ी जाएगी।</p>`}
+<h3>कोई गलती मिली?</h3><p>कृपया हमें बताएं ताकि हम सुधार सकें। कार्यक्रम का नाम और गलती लिखकर <a href="mailto:contact@cgcsr.in">contact@cgcsr.in</a> पर ईमेल करें। हम आवेदन स्वीकार नहीं करते और व्यक्तिगत पात्रता के सवालों का जवाब नहीं दे सकते: इसके लिए संबंधित विभाग या कंपनी से संपर्क करें।</p>`}
 };
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $ = id => document.getElementById(id);
@@ -102,6 +102,26 @@ function card(s) {
     <div class="src"><span class="k">${t.srcs}:</span><ul>${src}</ul>${t.verified}: ${esc(s.verified)}</div>
   </article>`;
 }
+function govCard(s) {
+  const t = T[L];
+  const src = s.sources.map(([lab,url,off]) => `<li><a href="${esc(url)}" target="_blank" rel="noopener">${esc(lab)}</a> (${off?t.offS:t.newsS})</li>`).join("");
+  const steps = s.steps[L];
+  return `<article class="card gcard">
+    <div class="org">${esc(s.dept[L])}</div>
+    <h3>${esc(s.name[L])}</h3>
+    <div class="tags"><span class="tag gov">${esc(t.gTag)}</span><span class="tag ${s.basis==="official"?"off":"news"}">${esc(s.basis==="official"?t.off:t.news)}</span></div>
+    <p class="simple">${esc(s.simple[L])}</p>
+    <p><span class="k">${t.what}:</span> ${esc(s.what[L])}</p>
+    <div><span class="k">${t.whoCan}:</span><ul>${s.who[L].map(w => `<li>${esc(w)}</li>`).join("")}</ul></div>
+    ${s.notFor ? `<p><span class="k">${t.notFor}:</span> ${esc(s.notFor[L])}</p>` : ""}
+    <div><span class="k">${t.flow}</span>
+      <ol class="flow" aria-label="${esc(t.flow)}">${steps.map((x,i) => `<li><span class="n" aria-hidden="true">${i+1}</span><span>${esc(x)}</span></li>`).join("")}</ol></div>
+    ${s.docs ? `<details><summary>${t.docs}</summary><p>${esc(s.docs[L])}</p></details>` : ""}
+    <p class="status">${esc(s.status[L])}</p>
+    <a class="btn offbtn" href="${esc(s.sources[0][1])}" target="_blank" rel="noopener">${esc(t.offPage)}</a>
+    <div class="src"><span class="k">${t.srcs}:</span><ul>${src}</ul>${t.verified}: ${esc(s.verified)}</div>
+  </article>`;
+}
 function render() {
   const t = T[L];
   const f = {d:$("fd").value,r:$("fr").value,g:$("fg").value,c:$("fc").value,i:$("fi").value,n:$("fn").value};
@@ -109,6 +129,9 @@ function render() {
   const list = D.schemes.filter(s => match(s,f)).sort((a,b) => (a.kind===b.kind?0:a.kind==="apply"?-1:1));
   $("count").textContent = t.n(list.length);
   $("cards").innerHTML = list.length ? list.map(card).join("") : `<div class="empty">${esc(t.none)}</div>`;
+  const gl = (D.govSchemes||[]).filter(s => match(s,f));
+  $("gcount").textContent = t.gn(gl.length);
+  $("gcards").innerHTML = gl.length ? gl.map(govCard).join("") : `<div class="empty">${esc(t.gNone)}</div>`;
 }
 function renderStatic() {
   const t = T[L];
