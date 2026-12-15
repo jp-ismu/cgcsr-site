@@ -81,6 +81,12 @@ footer p{margin:4px 0}
 .flow li:last-child>span:last-child{border-color:var(--ok);font-weight:600}
 .offbtn{align-self:flex-start;text-decoration:none;display:inline-flex;align-items:center}
 .links-h{margin:32px 0 12px;font-size:20px}
+.totop{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:50;min-height:48px;padding:10px 16px;border-radius:999px;border:2px solid var(--bandink);background:var(--band);color:var(--bandink);font:600 15px Mukta,sans-serif;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.3);display:inline-flex;align-items:center;gap:6px;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s}
+.totop.show{opacity:1;visibility:visible;transform:none}
+.totop:hover{background:var(--acc);color:var(--accink);border-color:var(--acc)}
+section[id],#find{scroll-margin-top:8px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media(max-width:600px){.totop .tl{display:none}.totop{padding:10px 14px}}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}body{font-size:16px}}
 @media(prefers-reduced-motion:no-preference){.card{animation:in .25s ease-out both}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1}}}
@@ -157,6 +163,8 @@ footer p{margin:4px 0}
   <p><b>cgcsr.in</b> · <span data-i="fNot">An independent, non-commercial awareness initiative. Not a government website and not affiliated with any government body or company.</span></p>
   <p><span data-i="fUpd">Data last updated</span>: <span id="upd"></span> · <a href="mailto:contact@cgcsr.in">contact@cgcsr.in</a></p>
 </div></footer>
+
+<button class="totop" id="totop" type="button" aria-label="Back to top"><span aria-hidden="true">↑</span><span class="tl" data-i="toTop">Back to top</span></button>
 
 <script src="data/data.js"></script>
 <script src="assets/app.js"></script>

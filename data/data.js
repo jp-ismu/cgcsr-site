@@ -3,7 +3,7 @@
    only when the eligibility text comes from the company's or Government's own page.
    Update "verified" (YYYY-MM-DD) each time you re-check a scheme. */
 window.CGCSR = {
-  updated: "2026-12-08",
+  updated: "2026-12-15",
 
   districts: [
     ["Balod","बालोद"],["Baloda Bazar-Bhatapara","बलौदाबाजार-भाटापारा"],["Balrampur-Ramanujganj","बलरामपुर-रामानुजगंज"],
@@ -21,7 +21,8 @@ window.CGCSR = {
   orgs: [
     { id:"secl", name:"South Eastern Coalfields Ltd (SECL)", hi:"साउथ ईस्टर्न कोलफील्ड्स लि. (एसईसीएल)", type:"central", sector:"Coal mining (Coal India subsidiary), HQ Bilaspur",
       districts:["Bilaspur","Korba","Raigarh","Korea","Manendragarh-Chirmiri-Bharatpur","Surajpur","Surguja","Balrampur-Ramanujganj"],
-      links:[["SECL list of CSR activities","https://csr.secl-cil.in/list.php"],["SECL CSR activities (apps portal)","https://apps.secl-cil.in/csr/CSR_List"]] },
+      links:[["SECL list of CSR activities","https://csr.secl-cil.in/list.php"],["SECL CSR activities (apps portal)","https://apps.secl-cil.in/csr/CSR_List"],["PIB, Jan 2026: SECL healthcare skill centre, Nava Raipur","https://pib.gov.in/PressReleasePage.aspx?PRID=2212373"]],
+      note:{en:"Coming up: SECL is funding (₹35.04 crore) a free healthcare skill training centre at Nava Raipur with Sri Sathya Sai Trust, for nursing assistant, technician and allied health courses. At least 20% of seats are reserved for youth from SECL districts. It is not open for admission yet as far as we found.",hi:"आगामी: एसईसीएल श्री सत्य साईं ट्रस्ट के साथ नवा रायपुर में निःशुल्क स्वास्थ्य कौशल प्रशिक्षण केंद्र (₹35.04 करोड़) बना रहा है, जिसमें नर्सिंग सहायक, तकनीशियन और संबद्ध स्वास्थ्य कोर्स होंगे। कम से कम 20% सीटें एसईसीएल ज़िलों के युवाओं के लिए आरक्षित। हमारी जानकारी में अभी प्रवेश शुरू नहीं हुआ है।"} },
     { id:"cil", name:"Coal India Ltd (parent of SECL)", hi:"कोल इंडिया लि.", type:"central", sector:"Coal mining, national",
       districts:"ALL", links:[["Thalassemia Bal Sewa Yojana","https://www.coalindia.in/departments/csr/tbsy/"]] },
     { id:"bsp", name:"SAIL Bhilai Steel Plant (BSP)", hi:"सेल भिलाई इस्पात संयंत्र", type:"central", sector:"Steel and captive mines",
@@ -73,11 +74,11 @@ window.CGCSR = {
       who:{en:["Resident of Chhattisgarh or Madhya Pradesh","At least 60% in Class 12 and eligible for NEET","Family income up to ₹8 lakh a year","Lives or studied within 25 km of an SECL site","Children of SECL employees are not eligible","These rules are from the 2024 call; check the current notice"],
            hi:["छत्तीसगढ़ या मध्यप्रदेश के निवासी","कक्षा 12 में कम से कम 60% और नीट के लिए पात्र","परिवार की आय ₹8 लाख प्रति वर्ष तक","एसईसीएल स्थल से 25 किमी के भीतर निवास या पढ़ाई","एसईसीएल कर्मचारियों के बच्चे पात्र नहीं","ये नियम 2024 की सूचना से हैं; वर्तमान सूचना ज़रूर देखें"]},
       how:{en:"SECL announces applications and an entrance test each year. Watch SECL's website and local newspapers.", hi:"एसईसीएल हर वर्ष आवेदन और प्रवेश परीक्षा की घोषणा करता है। एसईसीएल की वेबसाइट और स्थानीय समाचार पत्र देखें।"},
-      status:{en:"Last call we saw: October 2024 (for NEET 2025).", hi:"पिछली सूचना जो हमें मिली: अक्टूबर 2024 (नीट 2025 के लिए)।"},
+      status:{en:"Last call for applications we saw: October 2024 (for NEET 2025). In July 2026 the Ministry of Coal notified the scheme in the Gazette and it is listed on the Government DBT portal (news report). We have not found a 2026 application notice yet.", hi:"आवेदन की पिछली सूचना जो हमें मिली: अक्टूबर 2024 (नीट 2025 के लिए)। जुलाई 2026 में कोयला मंत्रालय ने इस योजना को राजपत्र में अधिसूचित किया और यह सरकारी डीबीटी पोर्टल पर सूचीबद्ध है (समाचार)। 2026 की आवेदन सूचना हमें अभी नहीं मिली।"},
       needs:["education"], audience:["student"], districts:["Korba","Raigarh","Korea","Surguja","Surajpur","Balrampur-Ramanujganj","Manendragarh-Chirmiri-Bharatpur"],
       gender:"any", category:null, incomeMax:800000, basis:"news",
-      sources:[["PIB (Ministry of Coal), 21 Mar 2025","https://pib.gov.in/PressReleasePage.aspx?PRID=2113761",true],["The CSR Journal, Oct 2024 (eligibility)","https://thecsrjournal.in/csr-news-secl-plants-saplings-invites-applications-for-neet-coaching-sushrut/",false]],
-      verified:"2026-12-08" },
+      sources:[["PIB (Ministry of Coal), 21 Mar 2025","https://pib.gov.in/PressReleasePage.aspx?PRID=2113761",true],["The CSR Journal, Oct 2024 (eligibility)","https://thecsrjournal.in/csr-news-secl-plants-saplings-invites-applications-for-neet-coaching-sushrut/",false],["The Pioneer, Jul 2026 (Gazette notification)","https://dailypioneer.com/news/slug-lite/coal-ministry-notifies-secls-csr-initiative-for-neet-aspirants?year=2026",false]],
+      verified:"2026-12-15" },
 
     { id:"secl-dhadkan", org:"secl", kind:"apply",
       name:{en:"SECL ki Dhadkan: free heart surgery for children", hi:"एसईसीएल की धड़कन: बच्चों की निःशुल्क हृदय सर्जरी"},
@@ -140,9 +141,9 @@ window.CGCSR = {
       what:{en:"Free job-oriented training in plastics and mould work for 500 young people: 400 seats for 8th pass, 80 diploma seats for 10th pass, 20 postgraduate diploma seats for science graduates.", hi:"500 युवाओं के लिए प्लास्टिक और मोल्ड कार्य में निःशुल्क रोज़गार-उन्मुख प्रशिक्षण: 8वीं पास के लिए 400, 10वीं पास के लिए 80 डिप्लोमा, विज्ञान स्नातकों के लिए 20 पीजी डिप्लोमा सीटें।"},
       who:{en:["Youth from Bastar and Dantewada","8th pass, 10th pass or science graduate depending on course"],hi:["बस्तर और दंतेवाड़ा के युवा","कोर्स के अनुसार 8वीं, 10वीं पास या विज्ञान स्नातक"]},
       how:{en:"Watch for NMDC or CIPET notices. Current batch dates are not confirmed.", hi:"एनएमडीसी या सिपेट की सूचना देखें। वर्तमान बैच की तिथियां पुष्ट नहीं।"},
-      status:{en:"Current status not confirmed.", hi:"वर्तमान स्थिति पुष्ट नहीं।"},
-      needs:["skills"], audience:["youth"], districts:["Bastar","Dantewada"], gender:"any", category:null, incomeMax:null, basis:"news",
-      sources:[["Outlook CSR 2025: NMDC","https://www.outlookindia.com/csr/csr-2025/nmdc",false]], verified:"2026-12-08" },
+      status:{en:"PIB (Feb 2026): the first batch of 80 sponsored students from Dantewada, Bastar, Sukma, Narayanpur, Kondagaon and Bijapur were all placed in jobs; minimum qualification Class 8. A news report said NMDC invited ST youth of Bastar and Dantewada for a free 10-month course with last date 30 June 2026. That call has closed; watch for the next one.", hi:"पीआईबी (फरवरी 2026): दंतेवाड़ा, बस्तर, सुकमा, नारायणपुर, कोंडागांव और बीजापुर के 80 प्रायोजित विद्यार्थियों के पहले बैच को रोज़गार मिला; न्यूनतम योग्यता कक्षा 8। एक समाचार के अनुसार एनएमडीसी ने बस्तर और दंतेवाड़ा के एसटी युवाओं से 10 माह के निःशुल्क कोर्स के लिए 30 जून 2026 तक आवेदन मांगे थे। वह सूचना बंद हो चुकी है; अगली सूचना देखें।"},
+      needs:["skills"], audience:["youth"], districts:["Bastar","Dantewada","Sukma","Narayanpur","Kondagaon","Bijapur"], gender:"any", category:null, incomeMax:null, basis:"news",
+      sources:[["PIB, 6 Feb 2026","https://www.pib.gov.in/PressReleasePage.aspx?PRID=2224335&reg=3&lang=1",true],["PSU Connect, Jun 2026 (10-month course call)","https://www.psuconnect.in/corporate-social-responsibility/nmdc-launches-free-10-month-skill-development-course-for-st-youth-in-bastar-and-dantewada",false],["Outlook CSR 2025: NMDC","https://www.outlookindia.com/csr/csr-2025/nmdc",false]], verified:"2026-12-15" },
 
     { id:"ntpc-gem", org:"ntpc", kind:"apply",
       name:{en:"NTPC Girl Empowerment Mission (GEM)", hi:"एनटीपीसी बालिका सशक्तिकरण मिशन (जेम)"},
@@ -206,6 +207,15 @@ window.CGCSR = {
       status:{en:"The official page is undated. Confirm current schedule.", hi:"आधिकारिक पेज पर तिथि नहीं है। वर्तमान कार्यक्रम की पुष्टि करें।"},
       needs:["health"], audience:["all","senior"], districts:["Durg"], gender:"any", category:null, incomeMax:null, basis:"official",
       sources:[["SAIL: BSP community page","https://sail.co.in/en/plants/bhilai-steel-plant/community",true]], verified:"2026-12-08" },
+
+    { id:"bsp-giftmilk", org:"bsp", kind:"area",
+      name:{en:"BSP Giftmilk: free fortified milk for school children", hi:"बीएसपी गिफ्टमिल्क: स्कूली बच्चों को निःशुल्क फोर्टिफाइड दूध"},
+      what:{en:"200 ml of fortified flavoured milk every school day for children in government schools near BSP's iron ore mines, to fight malnutrition. Milk comes through the Chhattisgarh Milk Federation.", hi:"बीएसपी की लौह अयस्क खदानों के पास के सरकारी स्कूलों के बच्चों को कुपोषण से बचाने के लिए हर स्कूल दिवस 200 मिली फोर्टिफाइड फ्लेवर्ड दूध। दूध छत्तीसगढ़ दुग्ध महासंघ के माध्यम से।"},
+      who:{en:["Children in selected government schools (102 schools in phase 1 and 2)","Phase 3 aims at about 4,000 more children near BSP's mines"],hi:["चयनित सरकारी स्कूलों के बच्चे (पहले दो चरणों में 102 स्कूल)","तीसरे चरण में खदानों के पास लगभग 4,000 और बच्चे"]},
+      how:{en:"No individual form. Schools are chosen by BSP. Ask your school headmaster whether your school is covered.", hi:"कोई व्यक्तिगत फॉर्म नहीं। स्कूलों का चयन बीएसपी करता है। अपने स्कूल के प्रधानपाठक से पूछें कि क्या आपका स्कूल शामिल है।"},
+      status:{en:"Third phase launched in January 2026 (news report).", hi:"तीसरा चरण जनवरी 2026 में शुरू (समाचार)।"},
+      needs:["health","education"], audience:["child","student"], districts:["Narayanpur","Kanker","Mohla-Manpur-Ambagarh Chowki","Balod"], gender:"any", category:null, incomeMax:null, basis:"news",
+      sources:[["The Hitavada, 8 Jan 2026","https://www.thehitavada.com//Encyc/2026/1/8/3rd-phase-of-bsps-giftmilk-launched.html",false]], verified:"2026-12-15" },
 
     { id:"balco-connect", org:"balco", kind:"apply",
       name:{en:"BALCO Connect: free coaching for CGPSC and Vyapam exams", hi:"बाल्को कनेक्ट: सीजीपीएससी और व्यापम की निःशुल्क कोचिंग"},
@@ -286,23 +296,23 @@ window.CGCSR = {
       steps:{en:["Register on the Mahtari Vandan portal when applications are open","Fill the form and upload documents","Provisional list shown at Gram Panchayat or ward","Final list and approval letter","₹1,000 every month into your bank account"],
              hi:["आवेदन खुले होने पर महतारी वंदन पोर्टल पर पंजीयन करें","फॉर्म भरें और दस्तावेज़ अपलोड करें","ग्राम पंचायत या वार्ड में अनंतिम सूची लगती है","अंतिम सूची और स्वीकृति पत्र","हर महीने ₹1,000 आपके बैंक खाते में"]},
       docs:{en:"Photo, residence proof (residence certificate, ration card or voter ID), Aadhaar of applicant and husband, marriage proof, age proof, bank passbook, self-declaration. Widows: husband's death certificate.", hi:"फोटो, निवास प्रमाण (निवास प्रमाण पत्र, राशन कार्ड या मतदाता पहचान पत्र), आवेदिका और पति का आधार, विवाह प्रमाण, आयु प्रमाण, बैंक पासबुक, स्व-घोषणा पत्र। विधवा के लिए: पति का मृत्यु प्रमाण पत्र।"},
-      status:{en:"On 8 Dec 2026 the official portal offered payment status, complaints and forms, but we did not see a new-application option. New registrations may not be open now. Beware of anyone charging money to \"register\" you.", hi:"8 दिसंबर 2026 को आधिकारिक पोर्टल पर भुगतान स्थिति, शिकायत और प्रपत्र उपलब्ध थे, पर नए आवेदन का विकल्प हमें नहीं दिखा। अभी नए पंजीयन शायद खुले नहीं हैं। \"पंजीयन\" के नाम पर पैसे मांगने वालों से सावधान रहें।"},
+      status:{en:"On 8 Dec 2026 the official portal offered payment status, complaints and forms, but we did not see a new-application option. New registrations may not be open now. A news report says the 34th monthly instalment (about ₹632.88 crore to about 67.42 lakh women) was paid on 5 Dec 2026. Beware of anyone charging money to \"register\" you.", hi:"8 दिसंबर 2026 को आधिकारिक पोर्टल पर भुगतान स्थिति, शिकायत और प्रपत्र उपलब्ध थे, पर नए आवेदन का विकल्प हमें नहीं दिखा। अभी नए पंजीयन शायद खुले नहीं हैं। \"पंजीयन\" के नाम पर पैसे मांगने वालों से सावधान रहें। एक समाचार के अनुसार 34वीं मासिक किस्त (लगभग ₹632.88 करोड़, लगभग 67.42 लाख महिलाओं को) 5 दिसंबर 2026 को जारी हुई।"},
       audience:["women"], needs:["financial"], gender:"female", category:null, incomeMax:null, districts:"ALL", basis:"official",
-      sources:[["Mahtari Vandan Yojana official portal","https://mahtarivandan.cgstate.gov.in/",true],["myScheme: Mahtari Vandan Yojana","https://www.myscheme.gov.in/schemes/mvy",true]], verified:"2026-12-08" },
+      sources:[["Mahtari Vandan Yojana official portal","https://mahtarivandan.cgstate.gov.in/",true],["myScheme: Mahtari Vandan Yojana","https://www.myscheme.gov.in/schemes/mvy",true],["Plutus IAS current affairs, 5 Dec 2026 (34th instalment)","https://plutusias.com/chhattisgarh-mahtari-vandan-yojana-34th-installment-released-for-67-lakh-women/",false]], verified:"2026-12-08" },
 
     { id:"krishak-unnati",
       name:{en:"Krishak Unnati Yojana", hi:"कृषक उन्नति योजना"},
       dept:{en:"Agriculture / Cooperation Department", hi:"कृषि / सहकारिता विभाग"},
       simple:{en:"Extra money for farmers who sell their paddy to the government at the cooperative society, on top of the central MSP.", hi:"सहकारी समिति में सरकार को धान बेचने वाले किसानों को केंद्र के समर्थन मूल्य के ऊपर अतिरिक्त राशि।"},
-      what:{en:"The state pays the difference between the central MSP and its own rate of ₹3,100 per quintal, for up to 21 quintals per acre, as one payment into the farmer's bank account.", hi:"राज्य सरकार केंद्र के समर्थन मूल्य और अपनी दर ₹3,100 प्रति क्विंटल के बीच का अंतर, अधिकतम 21 क्विंटल प्रति एकड़ तक, किसान के बैंक खाते में एकमुश्त देती है।"},
-      who:{en:["Farmers who sold paddy at government procurement centres (cooperative societies) in that season"],hi:["जिन किसानों ने उस सीज़न में शासकीय उपार्जन केंद्र (सहकारी समिति) पर धान बेचा"]},
+      what:{en:"The state pays the difference between the central MSP and its own rate of ₹3,100 per quintal, for up to 21 quintals per acre, into the farmer's bank account. For the 2026-27 season news reports put this at ₹13,839 per acre (₹659 × 21 quintals), paid on registered land even if you sell less than 21 quintals.", hi:"राज्य सरकार केंद्र के समर्थन मूल्य और अपनी दर ₹3,100 प्रति क्विंटल के बीच का अंतर, अधिकतम 21 क्विंटल प्रति एकड़ तक, किसान के बैंक खाते में देती है। समाचारों के अनुसार सीज़न 2026-27 में यह ₹13,839 प्रति एकड़ (₹659 × 21 क्विंटल) है, जो 21 क्विंटल से कम बेचने पर भी पंजीकृत रकबे पर मिलती है।"},
+      who:{en:["Farmers who sold paddy at government procurement centres (cooperative societies) in that season","New (Dec 2026): registered paddy farmers whose whole crop was destroyed by a natural disaster, if an officer certifies 100% loss and no paddy was sold from that land"],hi:["जिन किसानों ने उस सीज़न में शासकीय उपार्जन केंद्र (सहकारी समिति) पर धान बेचा","नया (दिसंबर 2026): पंजीकृत धान किसान जिनकी पूरी फसल प्राकृतिक आपदा से नष्ट हुई, यदि अधिकारी 100% क्षति प्रमाणित करे और उस ज़मीन से धान नहीं बेचा गया हो"]},
       notFor:null,
       steps:{en:["Register as a farmer (Agristack farmer ID) and with your cooperative society","Sell paddy at the society's procurement centre","MSP paid first","State pays the price difference later, directly to your bank"],
              hi:["किसान पंजीयन (एग्रीस्टैक किसान आईडी) और अपनी सहकारी समिति में पंजीयन कराएं","समिति के उपार्जन केंद्र पर धान बेचें","पहले समर्थन मूल्य का भुगतान","बाद में राज्य द्वारा अंतर राशि सीधे बैंक खाते में"]},
       docs:null,
-      status:{en:"Rate and limit are from a DD News report of Feb 2026 on the 2025-26 season. The 2026-27 state budget lists ₹10,000 crore for this scheme. Rules can change each season: confirm at your cooperative society.", hi:"दर और सीमा फरवरी 2026 की डीडी न्यूज़ रिपोर्ट (सीज़न 2025-26) से ली गई है। राज्य बजट 2026-27 में इस योजना के लिए ₹10,000 करोड़ का प्रावधान है। नियम हर सीज़न बदल सकते हैं: अपनी सहकारी समिति से पुष्टि करें।"},
+      status:{en:"Paddy buying for 2026-27 started on 15 November 2026 at ₹3,100 per quintal and up to 21 quintals per acre (news reports). On 11 Dec 2026 the State said farmers with total crop loss from disasters can also claim, through the paddy procurement portal or their society or LAMPS. Confirm details at your cooperative society.", hi:"सीज़न 2026-27 की धान खरीदी 15 नवंबर 2026 से ₹3,100 प्रति क्विंटल और अधिकतम 21 क्विंटल प्रति एकड़ पर शुरू हुई (समाचार)। 11 दिसंबर 2026 को राज्य ने बताया कि आपदा से पूरी फसल नष्ट होने वाले किसान भी धान उपार्जन पोर्टल, अपनी समिति या लैम्प्स के माध्यम से दावा कर सकते हैं। अपनी सहकारी समिति से पुष्टि करें।"},
       audience:["farmer"], needs:["livelihood","financial"], gender:"any", category:null, incomeMax:null, districts:"ALL", basis:"news",
-      sources:[["DD News: payment to paddy farmers (Feb 2026)","https://ddnews.gov.in/cm-vishnu-devs-big-decision-rs-10000-crore-to-be-paid-to-paddy-farmers-before-holi/",false],["CG Budget 2026-27 key highlights (PDF)","https://finance.cg.gov.in/budget_doc/2026-2027/key_Highlight/Key_Highlight-E.pdf",true]], verified:"2026-12-08" },
+      sources:[["DD News: payment to paddy farmers (Feb 2026)","https://ddnews.gov.in/cm-vishnu-devs-big-decision-rs-10000-crore-to-be-paid-to-paddy-farmers-before-holi/",false],["CG Budget 2026-27 key highlights (PDF)","https://finance.cg.gov.in/budget_doc/2026-2027/key_Highlight/Key_Highlight-E.pdf",true],["DD India, 11 Dec 2026: total crop loss farmers covered","https://ddindia.co.in/2026/12/chhattisgarh-govt-extends-input-assistance-scheme-benefits-to-farmers-losing-paddy-crop-to-disasters/",false],["NationPress, 7 Dec 2026: ₹13,839 per acre","https://www.nationpress.com/national/13839-acre-aid-below-21q-paddy-sales",false],["IND24, 15 Nov 2026: paddy buying starts","https://www.ind24.tv/chhattisgarh/chhattisgarh-dhan-kharidi-2026-27-21-quintal-per-acre-3100-msp-krishak-unnati-yojana",false]], verified:"2026-12-15" },
 
     { id:"ddu-bhoomihin",
       name:{en:"Deendayal Upadhyay Bhumihin Krishi Majdoor Kalyan Yojana", hi:"दीनदयाल उपाध्याय भूमिहीन कृषि मजदूर कल्याण योजना"},

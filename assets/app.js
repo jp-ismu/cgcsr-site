@@ -2,7 +2,7 @@
 const D = window.CGCSR;
 const T = {
   en:{notice:"Independent awareness website. Not a government website. Not linked to any company or government body. Always confirm with the official source.",
-    navFind:"Find schemes",navOrgs:"Companies",navOther:"Govt schemes",navAbout:"About",
+    navFind:"Find schemes",navOrgs:"Companies",navOther:"Govt schemes",navAbout:"About",toTop:"Back to top",
     title:"Company help programmes in Chhattisgarh, in one place",
     lead:"Companies working in Chhattisgarh run free coaching, scholarships, health care and skill training under CSR (Corporate Social Responsibility). Answer a few questions to see what may apply to you.",
     leadNote:"Every entry shows where the information came from and when we last checked it. Rules change, so confirm with the company before you apply.",
@@ -29,7 +29,7 @@ const T = {
 <h3>Why companies run these programmes</h3><p>Under Section 135 of the Companies Act, 2013, companies above certain size or profit limits must spend at least 2% of their average net profit on CSR. Company-wise and district-wise spending is published on the <a href="https://www.csr.gov.in/">National CSR Portal</a>.</p>
 <h3>Found a mistake?</h3><p>Please tell us so we can correct it. Email <a href="mailto:contact@cgcsr.in">contact@cgcsr.in</a> with the programme name and what is wrong. We cannot process applications or answer questions about your personal eligibility: please contact the department or company for that.</p>`},
   hi:{notice:"स्वतंत्र जागरूकता वेबसाइट। यह सरकारी वेबसाइट नहीं है। किसी कंपनी या सरकारी संस्था से संबद्ध नहीं। हमेशा आधिकारिक स्रोत से पुष्टि करें।",
-    navFind:"योजना खोजें",navOrgs:"कंपनियां",navOther:"सरकारी योजनाएं",navAbout:"परिचय",
+    navFind:"योजना खोजें",navOrgs:"कंपनियां",navOther:"सरकारी योजनाएं",navAbout:"परिचय",toTop:"ऊपर जाएं",
     title:"छत्तीसगढ़ में कंपनियों के सहायता कार्यक्रम, एक ही जगह",
     lead:"छत्तीसगढ़ में काम करने वाली कंपनियां सीएसआर (कॉरपोरेट सामाजिक दायित्व) के तहत निःशुल्क कोचिंग, छात्रवृत्ति, इलाज और कौशल प्रशिक्षण देती हैं। कुछ सवालों के जवाब दें और देखें कि आपके लिए क्या हो सकता है।",
     leadNote:"हर जानकारी के साथ उसका स्रोत और हमारी पिछली जांच की तिथि दी गई है। नियम बदलते रहते हैं, इसलिए आवेदन से पहले कंपनी से पुष्टि करें।",
@@ -138,6 +138,7 @@ function renderStatic() {
   document.documentElement.lang = L;
   document.querySelectorAll("[data-i]").forEach(el => { const v = t[el.dataset.i]; if (typeof v==="string") el.textContent = v; });
   $("lang").textContent = L==="hi" ? "English" : "हिंदी";
+  $("totop").setAttribute("aria-label", t.toTop);
   const grp = [["central",t.gCentral],["state",t.gState],["private",t.gPrivate]];
   $("orgs").innerHTML = grp.map(([k,h]) => `<div><h3>${esc(h)}</h3><div class="olist">${D.orgs.filter(o => o.type===k).map(o => `
     <div class="o"><b>${esc(L==="hi"?o.hi:o.name)}</b>${esc(o.sector)}<br>${esc(t.where)}: ${esc(o.districts==="ALL"?t.allCG:o.districts.map(dName).join(", "))}
@@ -153,6 +154,9 @@ $("finder").addEventListener("submit", e => { e.preventDefault(); render(); $("r
 ["fd","fr","fg","fc","fi","fn"].forEach(id => $(id).addEventListener("change", render));
 $("reset").addEventListener("click", () => { ["fd","fr","fg","fc","fi","fn"].forEach(id => $(id).value=""); render(); });
 $("lang").addEventListener("click", () => { L = L==="hi"?"en":"hi"; try { localStorage.setItem("cgcsr-lang", L); } catch(e) {} renderStatic(); });
+{ const b = $("totop"), onS = () => b.classList.toggle("show", window.scrollY > 400);
+  window.addEventListener("scroll", onS, {passive:true}); onS();
+  b.addEventListener("click", () => { window.scrollTo({top:0}); if (location.hash) history.replaceState(null, "", location.pathname + location.search); $("top").focus({preventScroll:true}); }); }
 fillForm();
 try { const f = JSON.parse(localStorage.getItem("cgcsr-f")||"{}"); for (const [id,k] of [["fd","d"],["fr","r"],["fg","g"],["fc","c"],["fi","i"],["fn","n"]]) if (f[k]) $(id).value = f[k]; } catch(e) {}
 renderStatic();
