@@ -1,0 +1,35 @@
+# Tells IndexNow search engines (Bing and others, not Google) which pages changed, once they are live.
+name: Notify search engines
+on:
+  push:
+    branches: [main]
+    paths: ["**.html", "sitemap.xml"]
+permissions:
+  contents: read
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      KEY: 384689c25bb0b5af4100ce8791261001
+      BEFORE: ${{ github.event.before }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Wait until this version is live
+        run: |
+          for i in $(seq 1 30); do
+            if curl -fsS https://cgcsr.in/ | cmp -s - index.html \
+              && curl -fsS https://cgcsr.in/sitemap.xml | cmp -s - sitemap.xml \
+              && [ "$(curl -fsS https://cgcsr.in/$KEY.txt)" = "$KEY" ]; then echo live; exit 0; fi
+            sleep 20
+          done
+          echo "The new version did not go live in time"; exit 1
+      - name: Submit changed pages
+        run: |
+          git diff --name-only --diff-filter=AM "$BEFORE" HEAD -- '*index.html' | sed 's|index.html$||; s|^|https://cgcsr.in/|' > urls.txt
+          [ -s urls.txt ] || { echo "no page changes"; exit 0; }
+          jq -Rn --arg k "$KEY" '{host:"cgcsr.in",key:$k,urlList:[inputs]}' urls.txt > body.json
+          curl -sS --fail-with-body -w '\nHTTP %{http_code}\n' -H 'Content-Type: application/json; charset=utf-8' --data @body.json https://api.indexnow.org/indexnow
+          echo "submitted $(wc -l < urls.txt) pages"

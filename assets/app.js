@@ -61,6 +61,8 @@ const $ = id => document.getElementById(id);
 const incLow = {a:0,b:72001,c:250001,d:800001};
 let L = "en";
 try { L = localStorage.getItem("cgcsr-lang") || (navigator.language||"").startsWith("hi") && "hi" || "en"; } catch(e) {}
+if (document.documentElement.dataset.page==="hi") L = "hi"; // the /hi/ page always opens in Hindi
+const pageUrl = s => (L==="hi" ? "/hi" : "") + "/schemes/" + s.id + "/"; // pages made by tools/build.mjs
 const dName = n => { const d = D.districts.find(x => x[0]===n); return d ? (L==="hi" ? d[1] : d[0]) : n; };
 
 function opts(sel, pairs) {
@@ -92,7 +94,7 @@ function card(s) {
   const src = s.sources.map(([lab,url,off]) => `<li><a href="${esc(url)}" target="_blank" rel="noopener">${esc(lab)}</a> (${off?t.offS:t.newsS})</li>`).join("");
   return `<article class="card">
     <div class="org">${esc(L==="hi"?o.hi:o.name)} · ${esc(t[o.type]||"")}</div>
-    <h3>${esc(s.name[L])}</h3>
+    <h3><a href="${esc(pageUrl(s))}">${esc(s.name[L])}</a></h3>
     <div class="tags"><span class="tag ${s.kind==="apply"?"apply":""}">${esc(s.kind==="apply"?t.apply:t.area)}</span><span class="tag ${s.basis==="official"?"off":"news"}">${esc(s.basis==="official"?t.off:t.news)}</span></div>
     <p><span class="k">${t.what}:</span> ${esc(s.what[L])}</p>
     <div><span class="k">${t.whoCan}:</span><ul>${s.who[L].map(w => `<li>${esc(w)}</li>`).join("")}</ul></div>
@@ -108,7 +110,7 @@ function govCard(s) {
   const steps = s.steps[L];
   return `<article class="card gcard">
     <div class="org">${esc(s.dept[L])}</div>
-    <h3>${esc(s.name[L])}</h3>
+    <h3><a href="${esc(pageUrl(s))}">${esc(s.name[L])}</a></h3>
     <div class="tags"><span class="tag gov">${esc(t.gTag)}</span><span class="tag ${s.basis==="official"?"off":"news"}">${esc(s.basis==="official"?t.off:t.news)}</span></div>
     <p class="simple">${esc(s.simple[L])}</p>
     <p><span class="k">${t.what}:</span> ${esc(s.what[L])}</p>
