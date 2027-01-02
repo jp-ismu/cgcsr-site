@@ -4,13 +4,14 @@ const T = {
   en:{notice:"Independent awareness website. Not a government website. Not linked to any company or government body. Always confirm with the official source.",
     navFind:"Find schemes",navOrgs:"Companies",navOther:"Govt schemes",navAbout:"About",toTop:"Back to top",
     title:"Company help programmes in Chhattisgarh, in one place",
-    lead:"Companies working in Chhattisgarh run free coaching, scholarships, health care and skill training under CSR (Corporate Social Responsibility). Answer a few questions to see what may apply to you.",
+    lead:"Companies working in Chhattisgarh run free coaching, scholarships, health care and skill training under CSR (Corporate Social Responsibility). This site also lists State Government schemes, internships and apprenticeships. Answer a few questions to see what may apply to you.",
     leadNote:"Every entry shows where the information came from and when we last checked it. Rules change, so confirm with the company before you apply.",
     fTitle:"Tell us about yourself",qDistrict:"Your district",qWho:"I am looking for help for",qGender:"Gender",qCat:"Social category",qInc:"Family income per year",qNeed:"Type of help",
     show:"Show programmes",reset:"Clear answers",rTitle:"Programmes that may apply",
     rSub:"\"Apply / get selected\" means a person can apply or be chosen. \"Area programme\" means it serves villages or areas, with no individual form.",
     oTitle:"Companies and their CSR pages",oSub:"Public sector and private companies working in Chhattisgarh. Where we have not yet found public information, we say so.",
     gTitle:"Chhattisgarh Government schemes",gSub:"Main State Government schemes, explained simply, with the steps to apply. These cards follow your answers above. Always check the official page: rules and dates change.",gLinks:"Official portals to search more schemes",gNone:"No State Government scheme in our list matched all your answers. Try \"Any / not sure\" for one question, or search myScheme below.",gTag:"Chhattisgarh Govt scheme",flow:"How to apply: step by step",docs:"Documents usually needed",notFor:"Not eligible",offPage:"Open official page",gn:(x)=>x===1?"1 government scheme":x+" government schemes",
+    navIntern:"Internships",iTitle:"Internships and apprenticeships",iSub:"Training places, mostly paid, in companies and public sector units working in Chhattisgarh. These are not CSR schemes and not permanent jobs. Most calls open for only a few weeks, so we also list calls that have closed: register on the portals now and watch for the next one. We found no current official notice for NTPC, BALCO, Jindal or Adani in Chhattisgarh.",iLinks:"Official portals: register here first",iNone:"No internship or apprenticeship in our list matched all your answers. Try \"Any / not sure\" for one question, or search the official portals below.",in_:(x)=>x===1?"1 internship or apprenticeship":x+" internships and apprenticeships",intern:"Internship",appr:"Apprenticeship",closed:"Last call closed",pay:"Stipend",place:"Training place",
     aTitle:"About this website",fNot:"An independent, non-commercial awareness initiative. Not a government website and not affiliated with any government body or company.",fUpd:"Data last updated",
     any:"Any / not sure",allD:"All districts",
     who:{student:"A student",youth:"A young job seeker",women:"A woman or girl",child:"A child (health or schooling)",farmer:"A farmer or village",worker:"A worker or labourer",senior:"An elderly person"},
@@ -31,13 +32,14 @@ const T = {
   hi:{notice:"स्वतंत्र जागरूकता वेबसाइट। यह सरकारी वेबसाइट नहीं है। किसी कंपनी या सरकारी संस्था से संबद्ध नहीं। हमेशा आधिकारिक स्रोत से पुष्टि करें।",
     navFind:"योजना खोजें",navOrgs:"कंपनियां",navOther:"सरकारी योजनाएं",navAbout:"परिचय",toTop:"ऊपर जाएं",
     title:"छत्तीसगढ़ में कंपनियों के सहायता कार्यक्रम, एक ही जगह",
-    lead:"छत्तीसगढ़ में काम करने वाली कंपनियां सीएसआर (कॉरपोरेट सामाजिक दायित्व) के तहत निःशुल्क कोचिंग, छात्रवृत्ति, इलाज और कौशल प्रशिक्षण देती हैं। कुछ सवालों के जवाब दें और देखें कि आपके लिए क्या हो सकता है।",
+    lead:"छत्तीसगढ़ में काम करने वाली कंपनियां सीएसआर (कॉरपोरेट सामाजिक दायित्व) के तहत निःशुल्क कोचिंग, छात्रवृत्ति, इलाज और कौशल प्रशिक्षण देती हैं। यहां राज्य सरकार की योजनाएं, इंटर्नशिप और अप्रेंटिसशिप भी हैं। कुछ सवालों के जवाब दें और देखें कि आपके लिए क्या हो सकता है।",
     leadNote:"हर जानकारी के साथ उसका स्रोत और हमारी पिछली जांच की तिथि दी गई है। नियम बदलते रहते हैं, इसलिए आवेदन से पहले कंपनी से पुष्टि करें।",
     fTitle:"अपने बारे में बताएं",qDistrict:"आपका ज़िला",qWho:"सहायता किसके लिए चाहिए",qGender:"लिंग",qCat:"सामाजिक वर्ग",qInc:"परिवार की वार्षिक आय",qNeed:"किस प्रकार की सहायता",
     show:"कार्यक्रम दिखाएं",reset:"जवाब हटाएं",rTitle:"आपके लिए संभावित कार्यक्रम",
     rSub:"\"आवेदन / चयन\" का अर्थ है कि व्यक्ति आवेदन कर सकता है या चुना जा सकता है। \"क्षेत्र कार्यक्रम\" गांवों या क्षेत्रों के लिए है, इसमें व्यक्तिगत फॉर्म नहीं होता।",
     oTitle:"कंपनियां और उनके सीएसआर पेज",oSub:"छत्तीसगढ़ में काम करने वाली सार्वजनिक और निजी कंपनियां। जहां हमें सार्वजनिक जानकारी अभी नहीं मिली, वहां हमने यह साफ़ लिखा है।",
     gTitle:"छत्तीसगढ़ शासन की योजनाएं",gSub:"राज्य सरकार की मुख्य योजनाएं, सरल भाषा में, आवेदन के चरणों के साथ। ये कार्ड ऊपर दिए आपके जवाबों के अनुसार दिखते हैं। हमेशा आधिकारिक पेज देखें: नियम और तिथियां बदलती हैं।",gLinks:"और योजनाएं खोजने के लिए आधिकारिक पोर्टल",gNone:"हमारी सूची की कोई राज्य सरकारी योजना आपके सभी जवाबों से मेल नहीं खाई। किसी एक सवाल में \"कोई भी / पता नहीं\" चुनें, या नीचे माईस्कीम पर खोजें।",gTag:"छत्तीसगढ़ शासन की योजना",flow:"आवेदन कैसे करें: चरण दर चरण",docs:"आमतौर पर ज़रूरी दस्तावेज़",notFor:"पात्र नहीं",offPage:"आधिकारिक पेज खोलें",gn:(x)=>x+" सरकारी योजनाएं",
+    navIntern:"इंटर्नशिप",iTitle:"इंटर्नशिप और अप्रेंटिसशिप",iSub:"छत्तीसगढ़ में काम करने वाली कंपनियों और सार्वजनिक उपक्रमों में प्रशिक्षण, अधिकतर वज़ीफ़े के साथ। ये सीएसआर योजनाएं नहीं हैं और स्थायी नौकरी भी नहीं। अधिकतर आवेदन कुछ ही हफ्तों के लिए खुलते हैं, इसलिए हम बंद हो चुकी सूचनाएं भी दिखाते हैं: पोर्टल पर पंजीयन अभी कर लें और अगली सूचना देखते रहें। छत्तीसगढ़ में एनटीपीसी, बाल्को, जिंदल या अदाणी की कोई वर्तमान आधिकारिक सूचना हमें नहीं मिली।",iLinks:"आधिकारिक पोर्टल: पहले यहां पंजीयन करें",iNone:"हमारी सूची की कोई इंटर्नशिप या अप्रेंटिसशिप आपके सभी जवाबों से मेल नहीं खाई। किसी एक सवाल में \"कोई भी / पता नहीं\" चुनें, या नीचे आधिकारिक पोर्टल पर खोजें।",in_:(x)=>x+" इंटर्नशिप और अप्रेंटिसशिप",intern:"इंटर्नशिप",appr:"अप्रेंटिसशिप",closed:"पिछली सूचना बंद",pay:"वज़ीफ़ा",place:"प्रशिक्षण स्थान",
     aTitle:"इस वेबसाइट के बारे में",fNot:"एक स्वतंत्र, गैर-व्यावसायिक जागरूकता पहल। यह सरकारी वेबसाइट नहीं है और किसी सरकारी संस्था या कंपनी से संबद्ध नहीं है।",fUpd:"जानकारी पिछली बार अपडेट",
     any:"कोई भी / पता नहीं",allD:"सभी ज़िले",
     who:{student:"विद्यार्थी",youth:"नौकरी खोज रहे युवा",women:"महिला या बालिका",child:"बच्चा (इलाज या पढ़ाई)",farmer:"किसान या गांव",worker:"श्रमिक या मजदूर",senior:"बुज़ुर्ग"},
@@ -120,7 +122,27 @@ function govCard(s) {
       <ol class="flow" aria-label="${esc(t.flow)}">${steps.map((x,i) => `<li><span class="n" aria-hidden="true">${i+1}</span><span>${esc(x)}</span></li>`).join("")}</ol></div>
     ${s.docs ? `<details><summary>${t.docs}</summary><p>${esc(s.docs[L])}</p></details>` : ""}
     <p class="status">${esc(s.status[L])}</p>
-    <a class="btn offbtn" href="${esc(s.sources[0][1])}" target="_blank" rel="noopener">${esc(t.offPage)}</a>
+    ${s.sources[0][2] ? `<a class="btn offbtn" href="${esc(s.sources[0][1])}" target="_blank" rel="noopener">${esc(t.offPage)}</a>` : ""}
+    <div class="src"><span class="k">${t.srcs}:</span><ul>${src}</ul>${t.verified}: ${esc(s.verified)}</div>
+  </article>`;
+}
+const isOpen = s => !s.closes || Date.now() <= Date.parse(s.closes + "T23:59:59+05:30");
+function internCard(s) {
+  const t = T[L], o = D.orgs.find(x => x.id===s.org);
+  const src = s.sources.map(([lab,url,off]) => `<li><a href="${esc(url)}" target="_blank" rel="noopener">${esc(lab)}</a> (${off?t.offS:t.newsS})</li>`).join("");
+  return `<article class="card gcard">
+    <div class="org">${esc(o ? (L==="hi"?o.hi:o.name)+" · "+(o.type==="central"&&o.id==="secr"?(L==="hi"?"भारतीय रेलवे":"Indian Railways"):t[o.type]) : s.dept[L])}</div>
+    <h3><a href="${esc(pageUrl(s))}">${esc(s.name[L])}</a></h3>
+    <div class="tags"><span class="tag gov">${esc(t[s.kind])}</span><span class="tag ${isOpen(s)?"apply":""}">${esc(isOpen(s)?s.when[L]:t.closed)}</span><span class="tag ${s.basis==="official"?"off":"news"}">${esc(s.basis==="official"?t.off:t.news)}</span></div>
+    <p><span class="k">${t.what}:</span> ${esc(s.what[L])}</p>
+    <p><span class="k">${t.pay}:</span> ${esc(s.pay[L])}</p>
+    <p><span class="k">${t.place}:</span> ${esc(s.place[L])}</p>
+    <div><span class="k">${t.whoCan}:</span><ul>${s.who[L].map(w => `<li>${esc(w)}</li>`).join("")}</ul></div>
+    ${s.notFor ? `<p><span class="k">${t.notFor}:</span> ${esc(s.notFor[L])}</p>` : ""}
+    <details><summary>${t.flow}</summary>
+      <ol class="flow" aria-label="${esc(t.flow)}">${s.steps[L].map((x,i) => `<li><span class="n" aria-hidden="true">${i+1}</span><span>${esc(x)}</span></li>`).join("")}</ol></details>
+    <p class="status">${esc(s.status[L])}</p>
+    <a class="btn offbtn" href="${esc(s.apply[1])}" target="_blank" rel="noopener">${esc(t.offPage)}: ${esc(s.apply[0])}</a>
     <div class="src"><span class="k">${t.srcs}:</span><ul>${src}</ul>${t.verified}: ${esc(s.verified)}</div>
   </article>`;
 }
@@ -134,6 +156,9 @@ function render() {
   const gl = (D.govSchemes||[]).filter(s => match(s,f));
   $("gcount").textContent = t.gn(gl.length);
   $("gcards").innerHTML = gl.length ? gl.map(govCard).join("") : `<div class="empty">${esc(t.gNone)}</div>`;
+  const il = D.internships.filter(s => match(s,f)).sort((a,b) => isOpen(b)-isOpen(a));
+  $("icount").textContent = $("ijump").textContent = t.in_(il.length);
+  $("icards").innerHTML = il.length ? il.map(internCard).join("") : `<div class="empty">${esc(t.iNone)}</div>`;
 }
 function renderStatic() {
   const t = T[L];
@@ -146,7 +171,9 @@ function renderStatic() {
     <div class="o"><b>${esc(L==="hi"?o.hi:o.name)}</b>${esc(o.sector)}<br>${esc(t.where)}: ${esc(o.districts==="ALL"?t.allCG:o.districts.map(dName).join(", "))}
     ${o.links.length ? `<ul>${o.links.map(([l,u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a></li>`).join("")}</ul>` : `<div class="note">${esc(t.noLink)}</div>`}
     ${o.note ? `<div class="note">${esc(o.note[L])}</div>` : ""}</div>`).join("")}</div></div>`).join("");
-  $("gov").innerHTML = D.govLinks.map(g => `<div class="o"><b><a href="${esc(g.url)}" target="_blank" rel="noopener">${esc(g.name[L])}</a></b>${esc(g.note[L])}</div>`).join("");
+  const links = list => list.map(g => `<div class="o"><b><a href="${esc(g.url)}" target="_blank" rel="noopener">${esc(g.name[L])}</a></b>${esc(g.note[L])}</div>`).join("");
+  $("gov").innerHTML = links(D.govLinks);
+  $("ilinks").innerHTML = links(D.internLinks);
   $("aboutBody").innerHTML = t.about;
   $("upd").textContent = D.updated;
   fillForm();

@@ -30,19 +30,19 @@ function runApp(lang) {
   };
   const ctx = vm.createContext({window, document, navigator:{language:"en"}, console});
   vm.runInContext(read("data/data.js"), ctx);
-  // T, card and govCard are private to app.js; hand them out from inside its block.
+  // T, card, govCard and internCard are private to app.js; hand them out from inside its block.
   const app = read("assets/app.js");
   const end = app.lastIndexOf("}");
-  vm.runInContext(app.slice(0, end) + "\nwindow.__x={T:T[L],card,govCard};\n}", ctx);
+  vm.runInContext(app.slice(0, end) + "\nwindow.__x={T:T[L],card,govCard,internCard};\n}", ctx);
   return {els, labels, D:window.CGCSR, ...window.__x};
 }
 
 const META = {
-  en:{title:"CSR and Government Schemes in Chhattisgarh | cgcsr.in", home:"All schemes",
-    desc:"Find free coaching, scholarships, health care, skill training and pensions in Chhattisgarh: company CSR schemes and State Government schemes, with sources. Independent site, not a government website.",
+  en:{title:"CSR and Government Schemes, Internships in Chhattisgarh | cgcsr.in", home:"All schemes",
+    desc:"Find free coaching, scholarships, health care, skill training and pensions in Chhattisgarh: company CSR and State Government schemes, internships and apprenticeships, with sources. Independent site, not a government website.",
     more:"See all schemes and check which may apply to you", other:"हिंदी में पढ़ें", related:"Similar schemes"},
-  hi:{title:"छत्तीसगढ़ की सीएसआर और सरकारी योजनाएं | cgcsr.in", home:"सभी योजनाएं",
-    desc:"छत्तीसगढ़ में निःशुल्क कोचिंग, छात्रवृत्ति, इलाज, कौशल प्रशिक्षण और पेंशन: कंपनियों की सीएसआर योजनाएं और राज्य सरकार की योजनाएं, स्रोत सहित। स्वतंत्र वेबसाइट, सरकारी वेबसाइट नहीं।",
+  hi:{title:"छत्तीसगढ़ की सीएसआर और सरकारी योजनाएं, इंटर्नशिप | cgcsr.in", home:"सभी योजनाएं",
+    desc:"छत्तीसगढ़ में निःशुल्क कोचिंग, छात्रवृत्ति, इलाज, कौशल प्रशिक्षण और पेंशन: सीएसआर और राज्य सरकार की योजनाएं, इंटर्नशिप और अप्रेंटिसशिप, स्रोत सहित। स्वतंत्र वेबसाइट, सरकारी वेबसाइट नहीं।",
     more:"सभी योजनाएं देखें और जानें कि आपके लिए क्या हो सकता है", other:"Read in English", related:"मिलती-जुलती योजनाएं"},
 };
 const pre = l => l === "hi" ? "/hi" : "";
@@ -78,22 +78,22 @@ const urls = [];
 for (const dir of ["schemes", "hi"]) fs.rmSync(path.join(ROOT, dir), {recursive:true, force:true}); // both are fully generated
 
 for (const l of ["en", "hi"]) {
-  const {els, labels, D, T, card, govCard} = runApp(l), m = META[l];
+  const {els, labels, D, T, card, govCard, internCard} = runApp(l), m = META[l];
 
   let h = setMeta(template, l, m.title, m.desc);
   h = h.replace(/(<(\w+)[^>]*\bdata-i="(\w+)"[^>]*>)[^<]*(<\/\2>)/g, (_, a, _t, k, z) => a + esc(labels[k]) + z);
   if (l === "hi") h = h.replace(/(id="lang"[^>]*>)[^<]*/, "$1English");
   h = fill(h, "head", "\n" + head(l, "/", m.title, m.desc, {"@context":"https://schema.org","@type":"WebSite",name:"cgcsr.in",alternateName:"CSR for CG",url:SITE + "/",inLanguage:["en","hi"]}) + "\n");
-  for (const id of ["cards","orgs","gcards","gov","aboutBody"]) h = fill(h, id, els[id].innerHTML);
-  for (const id of ["upd","count","gcount"]) h = fill(h, id, esc(els[id].textContent));
+  for (const id of ["cards","orgs","gcards","gov","icards","ilinks","aboutBody"]) h = fill(h, id, els[id].innerHTML);
+  for (const id of ["upd","count","gcount","icount","ijump"]) h = fill(h, id, esc(els[id].textContent));
   write(l === "hi" ? "hi/index.html" : "index.html", h);
   urls.push([pre(l) + "/", D.updated]);
 
-  const all = [...D.schemes.map(s => [s, card]), ...D.govSchemes.map(s => [s, govCard])];
+  const all = [...D.schemes.map(s => [s, card]), ...D.govSchemes.map(s => [s, govCard]), ...D.internships.map(s => [s, internCard])];
   for (const [s, render] of all) {
     const p = `/schemes/${s.id}/`, name = s.name[l];
     const title = `${name} | cgcsr.in`, desc = cut((s.simple ? s.simple[l] + " " : "") + s.what[l]);
-    const near = all.filter(([o]) => o !== s && (o.simple ? 1 : 0) === (s.simple ? 1 : 0) && o.needs.some(n => s.needs.includes(n))).slice(0, 5);
+    const near = all.filter(([o, r]) => o !== s && r === render && o.needs.some(n => s.needs.includes(n))).slice(0, 5);
     const crumbs = {"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:[
       {"@type":"ListItem",position:1,name:m.home,item:SITE + pre(l) + "/"},{"@type":"ListItem",position:2,name,item:SITE + pre(l) + p}]};
     const body = render(s).replace(/<h3>[\s\S]*?<\/h3>/, "").replace(/<details>/g, "<details open>");
