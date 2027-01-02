@@ -11,13 +11,13 @@ const T = {
     rSub:"\"Apply / get selected\" means a person can apply or be chosen. \"Area programme\" means it serves villages or areas, with no individual form.",
     oTitle:"Companies and their CSR pages",oSub:"Public sector and private companies working in Chhattisgarh. Where we have not yet found public information, we say so.",
     gTitle:"Chhattisgarh Government schemes",gSub:"Main State Government schemes, explained simply, with the steps to apply. These cards follow your answers above. Always check the official page: rules and dates change.",gLinks:"Official portals to search more schemes",gNone:"No State Government scheme in our list matched all your answers. Try \"Any / not sure\" for one question, or search myScheme below.",gTag:"Chhattisgarh Govt scheme",flow:"How to apply: step by step",docs:"Documents usually needed",notFor:"Not eligible",offPage:"Open official page",gn:(x)=>x===1?"1 government scheme":x+" government schemes",
-    navIntern:"Internships",iTitle:"Internships and apprenticeships",iSub:"Training places, mostly paid, in companies and public sector units working in Chhattisgarh. These are not CSR schemes and not permanent jobs. Most calls open for only a few weeks, so we also list calls that have closed: register on the portals now and watch for the next one. We found no current official notice for NTPC, BALCO, Jindal or Adani in Chhattisgarh.",iLinks:"Official portals: register here first",iNone:"No internship or apprenticeship in our list matched all your answers. Try \"Any / not sure\" for one question, or search the official portals below.",in_:(x)=>x===1?"1 internship or apprenticeship":x+" internships and apprenticeships",intern:"Internship",appr:"Apprenticeship",closed:"Last call closed",pay:"Stipend",place:"Training place",
+    navIntern:"Internships",iTitle:"Internships and apprenticeships",iSub:"Training places, mostly paid, in companies and public sector units working in Chhattisgarh. These are not CSR schemes and not permanent jobs. Most calls open for only a few weeks, so we also list calls that have closed: register on the portals now and watch for the next one. We found no current official notice for NTPC, BALCO, Jindal or Adani in Chhattisgarh.",iLinks:"Official portals: register here first",in_:(x)=>x===1?"1 internship or apprenticeship":x+" internships and apprenticeships",intern:"Internship",appr:"Apprenticeship",closed:"Last call closed",pay:"Stipend",place:"Training place",
     aTitle:"About this website",fNot:"An independent, non-commercial awareness initiative. Not a government website and not affiliated with any government body or company.",fUpd:"Data last updated",
     any:"Any / not sure",allD:"All districts",
     who:{student:"A student",youth:"A young job seeker",women:"A woman or girl",child:"A child (health or schooling)",farmer:"A farmer or village",worker:"A worker or labourer",senior:"An elderly person"},
     gen:{female:"Female",male:"Male"},cat:{ST:"Scheduled Tribe (ST)",SC:"Scheduled Caste (SC)",OBC:"Other Backward Class (OBC)",GEN:"General"},
     inc:{a:"Up to ₹72,000",b:"₹72,001 to ₹2.5 lakh",c:"₹2.5 lakh to ₹8 lakh",d:"More than ₹8 lakh"},
-    need:{education:"Education and coaching",health:"Health and treatment",skills:"Skill training and jobs",livelihood:"Farming and livelihood",community:"Village facilities",financial:"Pension or cash support"},
+    need:{education:"Education and coaching",health:"Health and treatment",skills:"Skill training and jobs",intern:"Internship or apprenticeship",livelihood:"Farming and livelihood",community:"Village facilities",financial:"Pension or cash support"},
     apply:"Apply / get selected",area:"Area programme",central:"Central PSU",state:"State PSU",private:"Private company",
     whoCan:"Who can benefit",what:"What you get",how:"How to get it",where:"Districts",allCG:"All of Chhattisgarh",
     off:"Rules from official source",news:"Rules from news report: confirm",srcs:"Sources",verified:"Last verified",offS:"official",newsS:"news report",
@@ -39,13 +39,13 @@ const T = {
     rSub:"\"आवेदन / चयन\" का अर्थ है कि व्यक्ति आवेदन कर सकता है या चुना जा सकता है। \"क्षेत्र कार्यक्रम\" गांवों या क्षेत्रों के लिए है, इसमें व्यक्तिगत फॉर्म नहीं होता।",
     oTitle:"कंपनियां और उनके सीएसआर पेज",oSub:"छत्तीसगढ़ में काम करने वाली सार्वजनिक और निजी कंपनियां। जहां हमें सार्वजनिक जानकारी अभी नहीं मिली, वहां हमने यह साफ़ लिखा है।",
     gTitle:"छत्तीसगढ़ शासन की योजनाएं",gSub:"राज्य सरकार की मुख्य योजनाएं, सरल भाषा में, आवेदन के चरणों के साथ। ये कार्ड ऊपर दिए आपके जवाबों के अनुसार दिखते हैं। हमेशा आधिकारिक पेज देखें: नियम और तिथियां बदलती हैं।",gLinks:"और योजनाएं खोजने के लिए आधिकारिक पोर्टल",gNone:"हमारी सूची की कोई राज्य सरकारी योजना आपके सभी जवाबों से मेल नहीं खाई। किसी एक सवाल में \"कोई भी / पता नहीं\" चुनें, या नीचे माईस्कीम पर खोजें।",gTag:"छत्तीसगढ़ शासन की योजना",flow:"आवेदन कैसे करें: चरण दर चरण",docs:"आमतौर पर ज़रूरी दस्तावेज़",notFor:"पात्र नहीं",offPage:"आधिकारिक पेज खोलें",gn:(x)=>x+" सरकारी योजनाएं",
-    navIntern:"इंटर्नशिप",iTitle:"इंटर्नशिप और अप्रेंटिसशिप",iSub:"छत्तीसगढ़ में काम करने वाली कंपनियों और सार्वजनिक उपक्रमों में प्रशिक्षण, अधिकतर वज़ीफ़े के साथ। ये सीएसआर योजनाएं नहीं हैं और स्थायी नौकरी भी नहीं। अधिकतर आवेदन कुछ ही हफ्तों के लिए खुलते हैं, इसलिए हम बंद हो चुकी सूचनाएं भी दिखाते हैं: पोर्टल पर पंजीयन अभी कर लें और अगली सूचना देखते रहें। छत्तीसगढ़ में एनटीपीसी, बाल्को, जिंदल या अदाणी की कोई वर्तमान आधिकारिक सूचना हमें नहीं मिली।",iLinks:"आधिकारिक पोर्टल: पहले यहां पंजीयन करें",iNone:"हमारी सूची की कोई इंटर्नशिप या अप्रेंटिसशिप आपके सभी जवाबों से मेल नहीं खाई। किसी एक सवाल में \"कोई भी / पता नहीं\" चुनें, या नीचे आधिकारिक पोर्टल पर खोजें।",in_:(x)=>x+" इंटर्नशिप और अप्रेंटिसशिप",intern:"इंटर्नशिप",appr:"अप्रेंटिसशिप",closed:"पिछली सूचना बंद",pay:"वज़ीफ़ा",place:"प्रशिक्षण स्थान",
+    navIntern:"इंटर्नशिप",iTitle:"इंटर्नशिप और अप्रेंटिसशिप",iSub:"छत्तीसगढ़ में काम करने वाली कंपनियों और सार्वजनिक उपक्रमों में प्रशिक्षण, अधिकतर वज़ीफ़े के साथ। ये सीएसआर योजनाएं नहीं हैं और स्थायी नौकरी भी नहीं। अधिकतर आवेदन कुछ ही हफ्तों के लिए खुलते हैं, इसलिए हम बंद हो चुकी सूचनाएं भी दिखाते हैं: पोर्टल पर पंजीयन अभी कर लें और अगली सूचना देखते रहें। छत्तीसगढ़ में एनटीपीसी, बाल्को, जिंदल या अदाणी की कोई वर्तमान आधिकारिक सूचना हमें नहीं मिली।",iLinks:"आधिकारिक पोर्टल: पहले यहां पंजीयन करें",in_:(x)=>x+" इंटर्नशिप और अप्रेंटिसशिप",intern:"इंटर्नशिप",appr:"अप्रेंटिसशिप",closed:"पिछली सूचना बंद",pay:"वज़ीफ़ा",place:"प्रशिक्षण स्थान",
     aTitle:"इस वेबसाइट के बारे में",fNot:"एक स्वतंत्र, गैर-व्यावसायिक जागरूकता पहल। यह सरकारी वेबसाइट नहीं है और किसी सरकारी संस्था या कंपनी से संबद्ध नहीं है।",fUpd:"जानकारी पिछली बार अपडेट",
     any:"कोई भी / पता नहीं",allD:"सभी ज़िले",
     who:{student:"विद्यार्थी",youth:"नौकरी खोज रहे युवा",women:"महिला या बालिका",child:"बच्चा (इलाज या पढ़ाई)",farmer:"किसान या गांव",worker:"श्रमिक या मजदूर",senior:"बुज़ुर्ग"},
     gen:{female:"महिला",male:"पुरुष"},cat:{ST:"अनुसूचित जनजाति (एसटी)",SC:"अनुसूचित जाति (एससी)",OBC:"अन्य पिछड़ा वर्ग (ओबीसी)",GEN:"सामान्य"},
     inc:{a:"₹72,000 तक",b:"₹72,001 से ₹2.5 लाख",c:"₹2.5 लाख से ₹8 लाख",d:"₹8 लाख से अधिक"},
-    need:{education:"शिक्षा और कोचिंग",health:"स्वास्थ्य और इलाज",skills:"कौशल प्रशिक्षण और रोज़गार",livelihood:"खेती और आजीविका",community:"गांव की सुविधाएं",financial:"पेंशन या आर्थिक सहायता"},
+    need:{education:"शिक्षा और कोचिंग",health:"स्वास्थ्य और इलाज",skills:"कौशल प्रशिक्षण और रोज़गार",intern:"इंटर्नशिप या अप्रेंटिसशिप",livelihood:"खेती और आजीविका",community:"गांव की सुविधाएं",financial:"पेंशन या आर्थिक सहायता"},
     apply:"आवेदन / चयन",area:"क्षेत्र कार्यक्रम",central:"केंद्रीय सार्वजनिक उपक्रम",state:"राज्य सार्वजनिक उपक्रम",private:"निजी कंपनी",
     whoCan:"किसे लाभ",what:"क्या मिलता है",how:"कैसे प्राप्त करें",where:"ज़िले",allCG:"पूरा छत्तीसगढ़",
     off:"नियम आधिकारिक स्रोत से",news:"नियम समाचार से: पुष्टि करें",srcs:"स्रोत",verified:"पिछली जांच",offS:"आधिकारिक",newsS:"समाचार",
@@ -151,14 +151,21 @@ function render() {
   const f = {d:$("fd").value,r:$("fr").value,g:$("fg").value,c:$("fc").value,i:$("fi").value,n:$("fn").value};
   try { localStorage.setItem("cgcsr-f", JSON.stringify(f)); } catch(e) {}
   const list = D.schemes.filter(s => match(s,f)).sort((a,b) => (a.kind===b.kind?0:a.kind==="apply"?-1:1));
-  $("count").textContent = t.n(list.length);
-  $("cards").innerHTML = list.length ? list.map(card).join("") : `<div class="empty">${esc(t.none)}</div>`;
-  const gl = (D.govSchemes||[]).filter(s => match(s,f));
+  const gl = D.govSchemes.filter(s => match(s,f));
+  const byOpen = (a,b) => isOpen(b)-isOpen(a);
+  const il = D.internships.filter(s => match(s,f)).sort(byOpen);
+  // Once any question is answered, matching internships join the results. Before that they stay in their own section below.
+  const merged = Object.values(f).some(Boolean) && il.length > 0;
+  $("count").textContent = merged && !list.length ? "" : t.n(list.length);
+  $("gjump").textContent = t.gn(gl.length);
+  $("ijump").textContent = t.in_(il.length);
+  $("ijump").setAttribute("href", merged ? "#rintern" : "#internships");
+  $("cards").innerHTML = (list.length ? list.map(card).join("") : merged ? "" : `<div class="empty">${esc(t.none)}</div>`)
+    + (merged ? `<h3 class="rh" id="rintern">${esc(t.in_(il.length))}</h3>` + il.map(internCard).join("") : "");
   $("gcount").textContent = t.gn(gl.length);
   $("gcards").innerHTML = gl.length ? gl.map(govCard).join("") : `<div class="empty">${esc(t.gNone)}</div>`;
-  const il = D.internships.filter(s => match(s,f)).sort((a,b) => isOpen(b)-isOpen(a));
-  $("icount").textContent = $("ijump").textContent = t.in_(il.length);
-  $("icards").innerHTML = il.length ? il.map(internCard).join("") : `<div class="empty">${esc(t.iNone)}</div>`;
+  $("icount").textContent = t.in_(D.internships.length); // this section always shows the full list
+  $("icards").innerHTML = [...D.internships].sort(byOpen).map(internCard).join("");
 }
 function renderStatic() {
   const t = T[L];

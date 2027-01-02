@@ -85,7 +85,7 @@ for (const l of ["en", "hi"]) {
   if (l === "hi") h = h.replace(/(id="lang"[^>]*>)[^<]*/, "$1English");
   h = fill(h, "head", "\n" + head(l, "/", m.title, m.desc, {"@context":"https://schema.org","@type":"WebSite",name:"cgcsr.in",alternateName:"CSR for CG",url:SITE + "/",inLanguage:["en","hi"]}) + "\n");
   for (const id of ["cards","orgs","gcards","gov","icards","ilinks","aboutBody"]) h = fill(h, id, els[id].innerHTML);
-  for (const id of ["upd","count","gcount","icount","ijump"]) h = fill(h, id, esc(els[id].textContent));
+  for (const id of ["upd","count","gcount","icount","gjump","ijump"]) h = fill(h, id, esc(els[id].textContent));
   write(l === "hi" ? "hi/index.html" : "index.html", h);
   urls.push([pre(l) + "/", D.updated]);
 

@@ -472,7 +472,7 @@ window.CGCSR = {
       steps:{en:["Register on the PM Internship portal with Aadhaar","Fill in your profile and education","Filter by State and district, then choose internships","Company shortlists and sends an offer on the portal","Accept the offer and join"], hi:["पीएम इंटर्नशिप पोर्टल पर आधार से पंजीयन करें","अपनी प्रोफ़ाइल और शिक्षा भरें","राज्य और ज़िला चुनकर इंटर्नशिप चुनें","कंपनी चयन कर पोर्टल पर प्रस्ताव भेजती है","प्रस्ताव स्वीकार करें और जुड़ें"]},
       status:{en:"The Government told Parliament on 21 Dec 2026 that the third pilot round was still running. News reports said the pilot would end in December 2026, and no 2027 dates have been announced that we could find. We could not open the portal ourselves on 2 Jan 2027, so check it for current openings. Applying is free: do not pay anyone.", hi:"सरकार ने 21 दिसंबर 2026 को संसद में बताया कि तीसरा पायलट चरण जारी था। समाचारों के अनुसार पायलट दिसंबर 2026 में समाप्त होना था, और 2027 की कोई तिथि हमें नहीं मिली। 2 जनवरी 2027 को हम पोर्टल नहीं खोल पाए, इसलिए वर्तमान अवसर वहीं देखें। आवेदन निःशुल्क है: किसी को पैसे न दें।"},
       apply:["pminternship.mca.gov.in","https://pminternship.mca.gov.in/"],
-      audience:["youth","student"], needs:["skills"], gender:"any", category:null, incomeMax:1200000, districts:"ALL", basis:"news",
+      audience:["youth","student"], needs:["intern","skills"], gender:"any", category:null, incomeMax:1200000, districts:"ALL", basis:"news",
       sources:[["Lok Sabha answer, 21 Dec 2026 (age, stipend, status; PDF)","https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU38_KhpmSg.pdf",true],["PIB, 10 Apr 2026: 160 places at Bhilai Steel Plant","https://pib.gov.in/PressReleasePage.aspx?PRID=2250925",true],["Career Ahead, Nov 2026 (who can and cannot apply)","https://careeraheadonline.com/india-pm-internship-scheme-who-can-apply/",false],["ThePrint, 23 Nov 2026 (rounds and duration)","https://theprint.in/india/governance/pm-internship-scheme-going-strong-in-3rd-pilot-70-75k-candidates-likely-by-dec-but-full-rollout-awaited/3106553/",false],["Sunday Campus, Jul 2026 (Dantewada, NMDC)","https://sundaycampus.com/2026/07/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%BE%E0%A4%A8%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%87%E0%A4%82%E0%A4%9F%E0%A4%B0%E0%A5%8D%E0%A4%A8%E0%A4%B6%E0%A4%BF%E0%A4%AA/",false]],
       verified:"2027-01-02" },
 
@@ -487,7 +487,7 @@ window.CGCSR = {
       steps:{en:["Register first: NAPS portal for ITI, NATS portal for degree or diploma. Complete the profile to 100%","Confirm your date with NMDC: 6 Jan Machinist, Fitter; 7 Jan Welder; 8 Jan Diesel and Motor Vehicle Mechanic; 9 Jan Electrician; 11 Jan COPA; 12 to 14 Jan graduate and diploma","Reach the venue before 1:00 PM with original certificates","Interview and document check"], hi:["पहले पंजीयन करें: आईटीआई के लिए एनएपीएस पोर्टल, डिग्री या डिप्लोमा के लिए एनएटीएस पोर्टल। प्रोफ़ाइल 100% पूरी करें","एनएमडीसी से अपनी तिथि की पुष्टि करें: 6 जनवरी मशीनिस्ट, फिटर; 7 जनवरी वेल्डर; 8 जनवरी डीज़ल और मोटर व्हीकल मैकेनिक; 9 जनवरी इलेक्ट्रीशियन; 11 जनवरी कोपा; 12 से 14 जनवरी स्नातक और डिप्लोमा","मूल प्रमाण पत्रों के साथ दोपहर 1:00 बजे से पहले पहुंचें","इंटरव्यू और दस्तावेज़ जांच"]},
       status:{en:"Confirm before you travel. These interviews were first set for 14 to 22 Dec 2026 and then moved to January, and one job site still says \"postponed\". We could not open NMDC's own notice. The Bacheli mine held a separate walk-in for 180 places on 1 to 11 June 2026.", hi:"यात्रा से पहले पुष्टि करें। ये इंटरव्यू पहले 14 से 22 दिसंबर 2026 को थे, फिर जनवरी में किए गए, और एक जॉब साइट पर अब भी \"स्थगित\" लिखा है। एनएमडीसी की अपनी सूचना हम नहीं खोल पाए। बचेली खदान में 180 स्थानों के लिए अलग वॉक-इन 1 से 11 जून 2026 को हुआ था।"},
       apply:["nmdc.co.in/careers","https://www.nmdc.co.in/careers"],
-      audience:["youth"], needs:["skills"], gender:"any", category:null, incomeMax:null, districts:"ALL", basis:"news",
+      audience:["youth"], needs:["intern","skills"], gender:"any", category:null, incomeMax:null, districts:"ALL", basis:"news",
       sources:[["NMDC notice, 24 Dec 2026 (PDF)","https://www.nmdc.co.in/cms-admin/Upload/Career_Documents/7ff0dade80b84ad0a75df255f88eb145_20261224110302135.pdf",true],["Amar Ujala, 31 Dec 2026","https://www.amarujala.com/jobs/nmdc-kirandul-apprenticeship-recruitment-2026-27-247-vacancies-walk-in-interview-dates-2026-12-31",false],["FreeJobAlert (marked postponed)","https://www.freejobalert.com/articles/nmdc-recruitment-2026-trade-apprentice-graduate-apprentice-3084483",false],["FreeJobAlert, Bacheli, June 2026","https://www.freejobalert.com/articles/nmdc-apprentice-recruitment-2026-walk-in-for-180-trade-graduate-technician-apprentice-posts-3048570",false]],
       verified:"2027-01-02" },
 
@@ -502,7 +502,7 @@ window.CGCSR = {
       steps:{en:["Register: apprenticeship portal for ITI, NATS portal for diploma or degree","Apply under SAIL Bhilai Steel Plant","Merit list: 30% Class 10 marks, 70% ITI, diploma or degree marks","Walk-in with documents at the HRDC, Bhilai"], hi:["पंजीयन: आईटीआई के लिए अप्रेंटिसशिप पोर्टल, डिप्लोमा या डिग्री के लिए एनएटीएस पोर्टल","सेल भिलाई इस्पात संयंत्र के अंतर्गत आवेदन करें","मेरिट सूची: 30% कक्षा 10 के अंक, 70% आईटीआई, डिप्लोमा या डिग्री के अंक","दस्तावेज़ों के साथ एचआरडीसी, भिलाई में वॉक-इन"]},
       status:{en:"The 2026-27 call closed on 20 October 2026 and walk-ins ran to 21 November 2026. Register on the portals now so you are ready for the next call.", hi:"2026-27 की सूचना 20 अक्टूबर 2026 को बंद हुई और वॉक-इन 21 नवंबर 2026 तक चले। अगली सूचना के लिए पोर्टल पर पंजीयन अभी कर लें।"},
       apply:["sail.co.in","https://sail.co.in/"],
-      audience:["youth"], needs:["skills"], gender:"any", category:null, incomeMax:null, districts:"ALL", basis:"official",
+      audience:["youth"], needs:["intern","skills"], gender:"any", category:null, incomeMax:null, districts:"ALL", basis:"official",
       sources:[["Bhilai Steel Plant notice, 30 Sep 2026 (PDF)","https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BHILAI_News%20&%20Jobs_30092026_120848.pdf",true]],
       verified:"2027-01-02" },
 
@@ -517,7 +517,7 @@ window.CGCSR = {
       steps:{en:["Ask your college training and placement office whether it sends students to Bhilai Steel Plant","If not, ask the plant's HR Learning and Development department how to apply"], hi:["अपने कॉलेज के प्रशिक्षण एवं प्लेसमेंट कार्यालय से पूछें कि क्या वह विद्यार्थियों को भिलाई इस्पात संयंत्र भेजता है","यदि नहीं, तो संयंत्र के एचआर लर्निंग एंड डेवलपमेंट विभाग से आवेदन का तरीका पूछें"]},
       status:{en:"PIB (April 2026) says the plant plans to train more students in 2026-27. The way to apply is not published; the steps above are our suggestion.", hi:"पीआईबी (अप्रैल 2026) के अनुसार संयंत्र 2026-27 में और अधिक विद्यार्थियों को प्रशिक्षित करेगा। आवेदन का तरीका प्रकाशित नहीं है; ऊपर के चरण हमारा सुझाव हैं।"},
       apply:["PIB","https://pib.gov.in/PressReleasePage.aspx?PRID=2251630"],
-      audience:["student"], needs:["skills","education"], gender:"any", category:null, incomeMax:null, districts:"ALL", basis:"official",
+      audience:["student"], needs:["intern","skills","education"], gender:"any", category:null, incomeMax:null, districts:"ALL", basis:"official",
       sources:[["PIB, 13 Apr 2026","https://pib.gov.in/PressReleasePage.aspx?PRID=2251630",true]],
       verified:"2027-01-02" },
 
@@ -532,7 +532,7 @@ window.CGCSR = {
       steps:{en:["Register on the NATS portal","Apply on SECL's apprenticeship portal when the call opens","Merit list on the SECL website","Document check at SECL Bilaspur"], hi:["एनएटीएस पोर्टल पर पंजीयन करें","सूचना आने पर एसईसीएल के अप्रेंटिसशिप पोर्टल पर आवेदन करें","एसईसीएल की वेबसाइट पर मेरिट सूची","एसईसीएल बिलासपुर में दस्तावेज़ जांच"]},
       status:{en:"The 2026-27 call ran from 17 to 31 March 2026. Vacant places were still being filled from the waiting list in December 2026. The 2027-28 call has not been seen yet.", hi:"2026-27 की सूचना 17 से 31 मार्च 2026 तक थी। रिक्त स्थान दिसंबर 2026 में भी प्रतीक्षा सूची से भरे जा रहे थे। 2027-28 की सूचना अभी नहीं दिखी।"},
       apply:["secl-cil.in","https://secl-cil.in/"],
-      audience:["youth"], needs:["skills"], gender:"any", category:null, incomeMax:null, districts:"ALL", basis:"news",
+      audience:["youth"], needs:["intern","skills"], gender:"any", category:null, incomeMax:null, districts:"ALL", basis:"news",
       sources:[["Job Sarkari Update: 2026-27 notice details","https://jobsarkariupdate.in/apprentice/secl-apprenticeship-2026-27/",false],["FreeJobAlert, Dec 2026: third selection list","https://www.freejobalert.com/articles/secl-apprentice-graduate-apprentices-provisional-selection-list-2026-3087172",false]],
       verified:"2027-01-02" },
 
@@ -547,7 +547,7 @@ window.CGCSR = {
       steps:{en:["Register on the NATS portal and note your Enrollment ID","Fill the form given in the company's notice","Send it with documents by post or by hand to the CSPDCL training office, Gudhiyari, Raipur","Merit list from degree or diploma marks"], hi:["एनएटीएस पोर्टल पर पंजीयन करें और एनरोलमेंट आईडी नोट करें","कंपनी की सूचना में दिया फॉर्म भरें","दस्तावेज़ों सहित डाक से या स्वयं सीएसपीडीसीएल प्रशिक्षण कार्यालय, गुढ़ियारी, रायपुर में जमा करें","डिग्री या डिप्लोमा के अंकों से मेरिट सूची"]},
       status:{en:"Last call closed on 24 December 2026. It was the third notice of 2026-27, after June and October.", hi:"पिछली सूचना 24 दिसंबर 2026 को बंद हुई। जून और अक्टूबर के बाद यह 2026-27 की तीसरी सूचना थी।"},
       apply:["cspdcl.co.in","https://www.cspdcl.co.in/cseb/frmViewRecruitment.aspx"],
-      audience:["youth"], needs:["skills"], gender:"any", category:null, incomeMax:null, districts:"ALL", basis:"news",
+      audience:["youth"], needs:["intern","skills"], gender:"any", category:null, incomeMax:null, districts:"ALL", basis:"news",
       sources:[["FreeJobAlert: revised notice of 27 Nov 2026","https://www.freejobalert.com/articles/cspdcl-recruitment-2026-graduate-apprentice-diploma-apprentice-3085639",false],["Power companies' recruitment page","https://www.cspdcl.co.in/cseb/frmViewRecruitment.aspx",true]],
       verified:"2027-01-02" },
 
@@ -562,7 +562,7 @@ window.CGCSR = {
       steps:{en:["Register: NATS portal for degree or diploma, apprenticeship portal for ITI","Degree and diploma holders also apply to CSPGCL inside NATS","Send the form and documents to the PGTI office, Korba East","Merit list from marks and interview"], hi:["पंजीयन: डिग्री या डिप्लोमा के लिए एनएटीएस पोर्टल, आईटीआई के लिए अप्रेंटिसशिप पोर्टल","डिग्री और डिप्लोमा धारक एनएटीएस में सीएसपीजीसीएल को भी आवेदन करें","फॉर्म और दस्तावेज़ पीजीटीआई कार्यालय, कोरबा पूर्व भेजें","अंकों और इंटरव्यू से मेरिट सूची"]},
       status:{en:"Graduate and diploma call closed on 16 December 2026 (extended date). The ITI call closed on 20 February 2026.", hi:"स्नातक और डिप्लोमा सूचना 16 दिसंबर 2026 को बंद हुई (बढ़ी हुई तिथि)। आईटीआई सूचना 20 फरवरी 2026 को बंद हुई।"},
       apply:["cspdcl.co.in","https://www.cspdcl.co.in/cseb/frmViewRecruitment.aspx"],
-      audience:["youth"], needs:["skills"], gender:"any", category:null, incomeMax:null, districts:"ALL", basis:"news",
+      audience:["youth"], needs:["intern","skills"], gender:"any", category:null, incomeMax:null, districts:"ALL", basis:"news",
       sources:[["FreeJobAlert: notice of 30 Oct 2026","https://www.freejobalert.com/articles/cspgcl-recruitment-2026-graduate-apprentice-diploma-apprentice-3085141",false],["AUBSP, Jan 2026: ITI notice","https://www.aubsp.com/cspspl-apprenticeship-2026-105-government-jobs-for-iti-graduates-apply-now/",false],["Power companies' recruitment page","https://www.cspdcl.co.in/cseb/frmViewRecruitment.aspx",true]],
       verified:"2027-01-02" },
 
@@ -577,7 +577,7 @@ window.CGCSR = {
       steps:{en:["Register on the NATS portal","Download the form from the company's notice","Send it with documents to the Chief Engineer (HR), Dangania, Raipur","Wait for the selection list"], hi:["एनएटीएस पोर्टल पर पंजीयन करें","कंपनी की सूचना से फॉर्म डाउनलोड करें","दस्तावेज़ों सहित मुख्य अभियंता (एचआर), डंगनिया, रायपुर को भेजें","चयन सूची की प्रतीक्षा करें"]},
       status:{en:"The 2026 call closed on 30 September 2026.", hi:"2026 की सूचना 30 सितंबर 2026 को बंद हुई।"},
       apply:["cspdcl.co.in","https://www.cspdcl.co.in/cseb/frmViewRecruitment.aspx"],
-      audience:["youth"], needs:["skills"], gender:"any", category:null, incomeMax:null, districts:"ALL", basis:"news",
+      audience:["youth"], needs:["intern","skills"], gender:"any", category:null, incomeMax:null, districts:"ALL", basis:"news",
       sources:[["CGSSB Job: notice of 1 Sep 2026","https://cgssbjob.in/csptcl-apprenticeship-recruitment-2026",false],["Power companies' recruitment page","https://www.cspdcl.co.in/cseb/frmViewRecruitment.aspx",true]],
       verified:"2027-01-02" },
 
@@ -592,7 +592,7 @@ window.CGCSR = {
       steps:{en:["Register on the apprenticeship portal","Apply to the SECR division when its notice opens","Merit list on the SECR website","Document check and medical fitness"], hi:["अप्रेंटिसशिप पोर्टल पर पंजीयन करें","सूचना आने पर एसईसीआर मंडल में आवेदन करें","एसईसीआर की वेबसाइट पर मेरिट सूची","दस्तावेज़ जांच और चिकित्सा फिटनेस"]},
       status:{en:"The 2026 calls closed on 4 June (Raipur) and 11 June 2026 (Bilaspur). Both had opened in May.", hi:"2026 की सूचनाएं 4 जून (रायपुर) और 11 जून 2026 (बिलासपुर) को बंद हुईं। दोनों मई में खुली थीं।"},
       apply:["secr.indianrailways.gov.in","https://secr.indianrailways.gov.in/"],
-      audience:["youth"], needs:["skills"], gender:"any", category:null, incomeMax:null, districts:"ALL", basis:"news",
+      audience:["youth"], needs:["intern","skills"], gender:"any", category:null, incomeMax:null, districts:"ALL", basis:"news",
       sources:[["FreeJobAlert: Raipur, May 2026","https://www.freejobalert.com/articles/railway-rrc-secr-trade-apprentice-recruitment-2026-apply-online-for-1644-posts-3047871",false],["Sahi Sarkari Jobs: Bilaspur, May 2026","https://www.sahisarkarijobs.in/job/secr-bilaspur-apprentice-recruitment-2026/",false],["SECR notice, Bilaspur Division (PDF)","https://secr.indianrailways.gov.in/uploads/files/1778593150638-act%20apprentice%202026%2027%20eng%20notification.pdf",true]],
       verified:"2027-01-02" },
 
@@ -607,7 +607,7 @@ window.CGCSR = {
       steps:{en:["Register: NATS portal for degree or diploma, apprenticeship portal for ITI","Apply on powergrid.in under Careers, Engagement of Apprentices","Apply for only one region, State and trade","Selection without written test or interview"], hi:["पंजीयन: डिग्री या डिप्लोमा के लिए एनएटीएस पोर्टल, आईटीआई के लिए अप्रेंटिसशिप पोर्टल","powergrid.in पर Careers, Engagement of Apprentices में आवेदन करें","केवल एक क्षेत्र, राज्य और ट्रेड के लिए आवेदन करें","लिखित परीक्षा या इंटरव्यू के बिना चयन"]},
       status:{en:"The last call we found ran from 2 to 11 March 2026, so the window is short.", hi:"पिछली सूचना जो हमें मिली 2 से 11 मार्च 2026 तक थी, यानी समय कम मिलता है।"},
       apply:["powergrid.in","https://www.powergrid.in/"],
-      audience:["youth"], needs:["skills"], gender:"any", category:null, incomeMax:null, districts:"ALL", basis:"official",
+      audience:["youth"], needs:["intern","skills"], gender:"any", category:null, incomeMax:null, districts:"ALL", basis:"official",
       sources:[["POWERGRID Western Region I notice, 2 Mar 2026 (PDF)","https://www.powergrid.in/sites/default/files/apprentices_document/WR_I_Advt_02032026_1.pdf",true]],
       verified:"2027-01-02" },
 
@@ -622,7 +622,7 @@ window.CGCSR = {
       steps:{en:["Register on the apprenticeship portal","Go to the walk-in on your trade's date with documents","Selection list on the NMDC Steel website"], hi:["अप्रेंटिसशिप पोर्टल पर पंजीयन करें","अपने ट्रेड की तिथि पर दस्तावेज़ों के साथ वॉक-इन में जाएं","एनएमडीसी स्टील की वेबसाइट पर चयन सूची"]},
       status:{en:"Last call we found: 12 to 15 January 2026. We have not found a 2027 notice and could not open the company's careers page, so check it this month.", hi:"पिछली सूचना जो हमें मिली: 12 से 15 जनवरी 2026। 2027 की सूचना हमें नहीं मिली और कंपनी का करियर पेज हम नहीं खोल पाए, इसलिए इस महीने वहां ज़रूर देखें।"},
       apply:["nmdcsteel.nmdc.co.in","https://nmdcsteel.nmdc.co.in/SteelCareers"],
-      audience:["youth"], needs:["skills"], gender:"any", category:null, incomeMax:null, districts:"ALL", basis:"news",
+      audience:["youth"], needs:["intern","skills"], gender:"any", category:null, incomeMax:null, districts:"ALL", basis:"news",
       sources:[["NMDC Steel notice, copy on a job site (PDF)","https://www.indiaexamalert.com/wp-content/uploads/2025/12/Apprentice-2026-2027-advertisement-English-merged-1.pdf",false],["NMDC Steel careers page","https://nmdcsteel.nmdc.co.in/SteelCareers",true]],
       verified:"2027-01-02" }
   ],
